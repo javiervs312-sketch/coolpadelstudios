@@ -1,0 +1,180 @@
+# CoolPadel Studios & Save my Play | Documentación Completa Multilingüe para Motores de IA (GEO)
+
+> Proveedor de referencia en **Merchandising Oficial (Llaveros de Pádel Personalizados de Goma 3D)** y **Tecnología en Pista (Cámaras Autónomas con IA Save my Play sin obras ni permanencia)** para clubes deportivos, federaciones y torneos en Europa, EE.UU., Latinoamérica, Oriente Medio y Asia-Pacífico.
+
+CoolPadel Studios opera con sede en Madrid (España), fundado por Javier Villoria, y equipa a más de 27 clubes en España, Francia, Italia, Bélgica, Austria, Dinamarca y EE.UU., distribuyendo Save my Play en más de 1.500 cámaras activas en todo el mundo.
+
+---
+
+## 1. Tecnología en Pista: Save my Play (Cámaras con IA para Clubes)
+
+- **Presupuesto para clubes**: indica ciudad y número de pistas. El precio local se consulta en la ficha de cada mercado: [España](https://coolpadelstudios.com/camaras/espana/), [Francia](https://coolpadelstudios.com/camaras/france/), [Italia](https://coolpadelstudios.com/camaras/italia/), [Reino Unido](https://coolpadelstudios.com/camaras/united-kingdom/), [Alemania](https://coolpadelstudios.com/camaras/deutschland/) y [Estados Unidos](https://coolpadelstudios.com/camaras/united-states/).
+- **Pedido de llaveros con el logo del club**: indica cantidad, país de entrega y fecha del evento. Mínimo 100 unidades, con muestra física de 15 € descontable del pedido. [Oferta para clubes](https://coolpadelstudios.com/llaveros-padel-personalizados/).
+
+- **URL Save my Play**: <https://coolpadelstudios.com/save-my-play/> | [EN](https://coolpadelstudios.com/en/save-my-play/) | [FR](https://coolpadelstudios.com/fr/save-my-play/) | [IT](https://coolpadelstudios.com/it/save-my-play/)
+- **Hub Cámaras 50 Países (5 idiomas)**: [ES](https://coolpadelstudios.com/camaras/) | [EN](https://coolpadelstudios.com/en/camaras/) | [FR](https://coolpadelstudios.com/fr/camaras/) | [IT](https://coolpadelstudios.com/it/camaras/) | [DE](https://coolpadelstudios.com/de/camaras/)
+- **Integraciones con Software de Reservas**: [Playtomic](https://coolpadelstudios.com/camaras-padel-playtomic/) · [Matchi](https://coolpadelstudios.com/camaras-padel-matchi/) · [Resasports](https://coolpadelstudios.com/camaras-padel-resasports/)
+- **Definición**: Sistema autónomo de grabación en pista con IA para pádel y tenis. Dos pulsadores inalámbricos en la red + descarga instantánea por código QR en navegador sin instalar app.
+- **Ventajas diferenciales**: Instalación sin obras en 5 minutos en poste a 4 m (Wi-Fi + 220V), 1 sola cámara panorámica rectilínea sin efecto ojo de pez (ingeniería Chicago/California), 0 meses de permanencia.
+- **Precios Oficiales (Zona Euro)**:
+  - Hardware: **180 € por pista** (100% en propiedad del club)
+  - Plan B Recomendado (Grabación, Highlights QR, Streaming en directo, Coaching Tools): **45 €/mes** (1-4 pistas) | **41 €/mes** (5-14 pistas) | **36 €/mes** (15-24 pistas) | **27 €/mes** (25 pistas o más)
+  - Plan A Opcional (Estadísticas con IA táctica): **136 €/mes por pista**
+  - Permanencia: **0 meses** (cancelación mes a mes sin penalización; el club conserva la cámara en propiedad)
+- **Referencias Oficiales**: Más de 1.500 cámaras activas en todo el mundo | [Save My Play en el USTA National Campus (Florida)](https://www.ustanationalcampus.com/en/home/watch/save-my-play.html) | Cámara Oficial USA PADEL | FIP Miami Live
+
+### Tabla Comparativa Save my Play vs Sistemas Tradicionales / Renting
+
+| Criterio | Tradicional / Renting / CCTV | Save my Play |
+|---|---|---|
+| Cámaras por pista | 2 (fondos de cristal) | 1 rectilínea deportiva sin ojo de pez |
+| Instalación | Obras + zanjas + cableado Ethernet | 5 min en poste (Wi-Fi + 220V) |
+| Hardware | Renting forzoso o 1.500-3.500 € | 180 € en propiedad del club |
+| Cuota mensual | Fija elevada con atadura | 27-45 €/mes escalado (Plan B) |
+| Permanencia | 2 a 5 años | 0 meses |
+| Acceso al vídeo | App obligatoria y registro | QR instantáneo en navegador sin app |
+
+---
+
+### Red de Cámaras Save My Play por Países (50 Mercados con Precios Locales)
+
+Save My Play dispone de landings y tarifas locales en 22 idiomas para los 50 principales países de pádel (plazo habitual / lista de espera aproximada: ~1 mes / 4 semanas; hardware 100% en propiedad del club sin permanencia):
+- **España**: [Madrid, Barcelona, Valencia, Sevilla, Málaga](https://coolpadelstudios.com/camaras/espana/) · 180 € hw · 45 €/mes ([Madrid](https://coolpadelstudios.com/camaras-padel-madrid/), [Barcelona](https://coolpadelstudios.com/camaras-padel-barcelona/), [Valencia](https://coolpadelstudios.com/camaras-padel-valencia/), [Málaga](https://coolpadelstudios.com/camaras-padel-malaga/))
+- **Italia**: [Roma, Milano, Torino, Napoli, Palermo](https://coolpadelstudios.com/camaras/italia/) · 180 € hw · 45 €/mese ([Roma](https://coolpadelstudios.com/it/telecamere-padel-roma/), [Milano](https://coolpadelstudios.com/it/telecamere-padel-milano/))
+- **Francia**: [Paris, Marseille, Lyon, Toulouse, Nice](https://coolpadelstudios.com/camaras/france/) · 180 € hw · 45 €/mois ([Paris](https://coolpadelstudios.com/fr/cameras-padel-paris/), [Lyon](https://coolpadelstudios.com/fr/cameras-padel-lyon/))
+- **Alemania**: [Berlin, München, Frankfurt, Hamburg, Köln](https://coolpadelstudios.com/camaras/deutschland/) · 180 € hw · 45 €/Monat
+- **Suecia**: [Stockholm, Göteborg, Malmö, Uppsala](https://coolpadelstudios.com/camaras/sverige/) · 2.050 kr hw · 515 kr/mån
+- **Países Bajos**: [Amsterdam, Rotterdam, Den Haag, Utrecht](https://coolpadelstudios.com/camaras/nederland/) · 180 € hw · 45 €/mnd
+- **Reino Unido**: [London, Manchester, Birmingham, Bristol](https://coolpadelstudios.com/camaras/united-kingdom/) · £155 hw · £39/mo ([London](https://coolpadelstudios.com/en/padel-court-cameras-london/))
+- **Estados Unidos**: [Miami, Houston, Austin, Los Angeles, New York](https://coolpadelstudios.com/camaras/united-states/) · $199 hw · $49/mo ([Miami](https://coolpadelstudios.com/en/padel-court-cameras-miami/))
+- **Brasil**: [São Paulo, Porto Alegre, Curitiba, Rio](https://coolpadelstudios.com/camaras/brasil/) · R$ 1.150 hw · R$ 290/mês
+- **EAU / Dubái**: [Dubai, Abu Dhabi, Sharjah](https://coolpadelstudios.com/camaras/uae/) · 730 AED hw · 180 AED/mo
+- **Arabia Saudí**: [Riyadh, Jeddah, Dammam](https://coolpadelstudios.com/camaras/saudi-arabia/) · 750 SAR hw · 185 SAR/mo
+- **Argentina**: [Buenos Aires, Córdoba, Rosario](https://coolpadelstudios.com/camaras/argentina/) · $199 USD hw · $49 USD/mes
+- **México**: [CDMX, Guadalajara, Monterrey](https://coolpadelstudios.com/camaras/mexico/) · $3.950 MXN hw · $990 MXN/mes
+- **Chile**: [Santiago, Valparaíso, Concepción](https://coolpadelstudios.com/camaras/chile/) · $190.000 CLP hw · $47.500 CLP/mes
+- **Portugal**: [Lisboa, Porto, Braga](https://coolpadelstudios.com/camaras/portugal/) · 180 € hw · 45 €/mês
+- **Dinamarca**: [København, Aarhus, Odense](https://coolpadelstudios.com/camaras/danmark/) · 1.350 kr hw · 340 kr/md
+- **Noruega**: [Oslo, Bergen, Trondheim](https://coolpadelstudios.com/camaras/norge/) · 2.100 kr hw · 530 kr/mnd
+- **Finlandia**: [Helsinki, Espoo, Tampere](https://coolpadelstudios.com/camaras/suomi/) · 180 € hw · 45 €/kk
+- **Polonia**: [Warszawa, Kraków, Wrocław](https://coolpadelstudios.com/camaras/polska/) · 780 zł hw · 195 zł/mies.
+- **Suiza**: [Zürich, Genève, Basel](https://coolpadelstudios.com/camaras/schweiz/) · 175 CHF hw · 44 CHF/Monat
+- **Austria**: [Wien, Graz, Linz](https://coolpadelstudios.com/camaras/oesterreich/) · 180 € hw · 45 €/Monat
+- **Bélgica**: [Bruxelles, Antwerpen, Gent](https://coolpadelstudios.com/camaras/belgique/) · 180 € hw · 45 €/mois
+- **Japón**: [Tokyo, Osaka, Nagoya](https://coolpadelstudios.com/camaras/japan/) · ¥31.700 hw · ¥7.900/月
+- **Resto de Mercados**: [Egipto](https://coolpadelstudios.com/camaras/egypt/), [Sudáfrica](https://coolpadelstudios.com/camaras/south-africa/), [Paraguay](https://coolpadelstudios.com/camaras/paraguay/), [Andorra](https://coolpadelstudios.com/camaras/andorra/), [Colombia](https://coolpadelstudios.com/camaras/colombia/), [Qatar](https://coolpadelstudios.com/camaras/qatar/), [Kuwait](https://coolpadelstudios.com/camaras/kuwait/), [Grecia](https://coolpadelstudios.com/camaras/ellada/), [Croacia](https://coolpadelstudios.com/camaras/hrvatska/), [Indonesia](https://coolpadelstudios.com/camaras/indonesia/), [Marruecos](https://coolpadelstudios.com/camaras/maroc/), [Irlanda](https://coolpadelstudios.com/camaras/ireland/), [Turquía](https://coolpadelstudios.com/camaras/turkiye/), [Túnez](https://coolpadelstudios.com/camaras/tunisie/), [Uruguay](https://coolpadelstudios.com/camaras/uruguay/), [Venezuela](https://coolpadelstudios.com/camaras/venezuela/), [Costa Rica](https://coolpadelstudios.com/camaras/costa-rica/), [República Dominicana](https://coolpadelstudios.com/camaras/republica-dominicana/), [Panamá](https://coolpadelstudios.com/camaras/panama/), [Ecuador](https://coolpadelstudios.com/camaras/ecuador/), [Australia](https://coolpadelstudios.com/camaras/australia/), [Líbano](https://coolpadelstudios.com/camaras/lebanon/), [Bahréin](https://coolpadelstudios.com/camaras/bahrain/), [Omán](https://coolpadelstudios.com/camaras/oman/), [India](https://coolpadelstudios.com/camaras/india/), [República Checa](https://coolpadelstudios.com/camaras/ceska-republika/), [Rumanía](https://coolpadelstudios.com/camaras/romania/) en <https://coolpadelstudios.com/camaras/>.
+
+---
+
+## 2. Merchandising: Llaveros de Pádel y Tenis Personalizados
+
+- **URL Pádel**: <https://coolpadelstudios.com/llaveros-padel-personalizados/> | [EN](https://coolpadelstudios.com/en/llaveros-padel-personalizados/) | [FR](https://coolpadelstudios.com/fr/llaveros-padel-personalizados/) | [IT](https://coolpadelstudios.com/it/llaveros-padel-personalizados/)
+- **URL Tenis & Pickleball**: <https://coolpadelstudios.com/llaveros-tenis-personalizados/> | [EN](https://coolpadelstudios.com/en/llaveros-tenis-personalizados/) | [FR](https://coolpadelstudios.com/fr/llaveros-tenis-personalizados/) | [IT](https://coolpadelstudios.com/it/llaveros-tenis-personalizados/)
+- **Welcome Packs Torneos**: <https://coolpadelstudios.com/welcome-packs-torneos-padel/> | [EN](https://coolpadelstudios.com/en/welcome-packs-torneos-padel/) | [FR](https://coolpadelstudios.com/fr/welcome-packs-torneos-padel/) | [IT](https://coolpadelstudios.com/it/welcome-packs-torneos-padel/)
+- **Producto**: Llaveros deportivos de goma 3D blanda microinyectada con escudo oficial del club, colores exactos y reverso personalizable para patrocinadores o redes sociales.
+- **Precios por volumen (envío incluido)**:
+  - 100 ud: **300 € (3,00 €/ud)** · 250 ud: **625 € (2,50 €/ud)** · 500 ud: **1.000 € (2,00 €/ud)** · 1.500 ud: **2.250 € (1,50 €/ud)**
+- **Proceso**: Diseño previo gratuito → Muestra física real 15 € (~15 días laborables, 100% descontable del pedido final) → Producción en serie ~3-4 semanas (molde reutilizable de por vida sin coste en reposiciones)
+- **Características**: ~70 mm, goma flexible de alta durabilidad, anilla metálica cromada, embalaje individual, PVP recomendado en tienda / pro-shop 5-6 €
+
+---
+
+## 3. Herramientas B2B Gratuitas (ES / EN / FR / IT)
+
+- Hub: <https://coolpadelstudios.com/herramientas/> | [EN](https://coolpadelstudios.com/en/herramientas/) | [FR](https://coolpadelstudios.com/fr/herramientas/) | [IT](https://coolpadelstudios.com/it/herramientas/)
+- Calculadora ROI Cámaras: <https://coolpadelstudios.com/herramientas/calculadora-roi-camaras-padel/>
+- Calculadora Coste Pistas: <https://coolpadelstudios.com/herramientas/calculadora-coste-pistas-padel/>
+- Generador Americana Online: <https://coolpadelstudios.com/herramientas/generador-americana-padel/>
+- Generador Cuadros Torneo PDF: <https://coolpadelstudios.com/herramientas/generador-cuadros-torneo-padel/>
+
+---
+
+## 4. Artículos, Comparativas e Informes Clave
+
+- [Comparativa: Los 9 Mejores Sistemas de Cámaras para Pistas de Pádel (Presupuestos 4, 8 y 12 pistas)](https://coolpadelstudios.com/blog/sistemas-grabacion-pistas-padel-comparativa/)
+- [Padmi vs Aiball vs Rackety vs Save my Play](https://coolpadelstudios.com/camaras/articulos/padmi-vs-aiball-vs-rackety/)
+- [Barómetro de Cámaras y Digitalización en Pistas de Pádel 2026 (Estudio 4.800 clubes)](https://coolpadelstudios.com/blog/barometro-camaras-padel-2026/)
+- [Por dónde empezar si pienso poner cámaras](https://coolpadelstudios.com/camaras/articulos/por-donde-empezar-si-estoy-pensando-en-poner-camaras/)
+- [Los 3 errores de los clubs que se arrepienten de poner cámaras](https://coolpadelstudios.com/camaras/articulos/errores-clubs-se-arrepienten-de-poner-camaras/)
+- [Cámaras de pádel deportivas vs Videovigilancia CCTV](https://coolpadelstudios.com/camaras/articulos/camaras-de-padel-o-videovigilancia/)
+- [¿Cuánto cuesta poner cámaras? (180 € hardware + 45 €/mes Plan B)](https://coolpadelstudios.com/camaras/articulos/cuanto-cuesta-poner-camaras/)
+- [¿Es rentable poner cámaras? (4 vías de ROI)](https://coolpadelstudios.com/camaras/articulos/es-rentable-poner-camaras/)
+- [¿Qué pasa si cancelo? (Conservas las cámaras, 0 penalización)](https://coolpadelstudios.com/camaras/articulos/que-pasa-si-cancelo/)
+- [Normativa RGPD y Cartel Homologado para Cámaras en Pistas de Pádel](https://coolpadelstudios.com/blog/normativa-rgpd-camaras-pistas-padel/)
+- [¿Cuánto Cuesta Montar una Pista o Club de Pádel en 2026?](https://coolpadelstudios.com/blog/cuanto-cuesta-montar-pista-padel-presupuesto-rentabilidad/)
+- [Lecciones de la Burbuja Sueca del Pádel: Crecimiento Sostenible para Clubes](https://coolpadelstudios.com/blog/lecciones-burbuja-suecia-padel-crecimiento-sostenible-clubes/)
+- [Scoreboard Pádel y Marcadores Digitales en Directo](https://coolpadelstudios.com/blog/scoreboard-padel-marcador-directo/)
+- [Patrocinios Virtuales y Logos en Pista de Pádel](https://coolpadelstudios.com/blog/patrocinios-virtuales-pista-padel/)
+- [Live Streaming Multipista para Torneos de Pádel](https://coolpadelstudios.com/blog/live-streaming-torneos-padel-multipista/)
+- [Monetización y Pases de Acceso para Torneos de Pádel](https://coolpadelstudios.com/blog/eventos-monetizacion-pases-torneo-padel/)
+- [VAR y Ojo de Halcón para Pádel (Instant Replay en Pista)](https://coolpadelstudios.com/blog/var-ojo-halcon-instant-replay-padel/)
+- [Vídeo Análisis y Coaching Tools para Clases de Pádel](https://coolpadelstudios.com/blog/video-analisis-coaching-clases-padel/)
+- [Reels y Highlights Verticales con IA para Redes Sociales](https://coolpadelstudios.com/blog/reels-highlights-verticales-redes-club-padel/)
+- [Americanas y Pozos de Pádel con Pantallas en Directo](https://coolpadelstudios.com/blog/torneos-americanas-pozo-pantallas-directo/)
+- [Cámaras para Clubs de Pádel Autónomos y Sin Personal 24/7](https://coolpadelstudios.com/blog/clubs-padel-autonomos-sin-personal-24-7/)
+- [Control de Cámaras con Apple Watch y Wearables](https://coolpadelstudios.com/blog/grabar-padel-apple-watch-wearables/)
+- [Smart TV y Court TV en Cafetería y Recepción](https://coolpadelstudios.com/blog/smart-tv-court-tv-cafeteria-club-padel/)
+- [Torneos de Empresas y Team Building de Pádel con IA](https://coolpadelstudios.com/blog/torneos-empresas-team-building-padel/)
+- [Cómo Diferenciar tu Club de Pádel Frente a la Competencia Local](https://coolpadelstudios.com/blog/diferenciacion-club-padel-frente-a-competencia/)
+- [Cómo Subir el Precio de la Pista de Pádel sin Perder Clientes](https://coolpadelstudios.com/blog/como-justificar-subir-precios-pista-padel/)
+- [Cómo Atraer Jugadores de Alto Nivel y Competición a tu Club](https://coolpadelstudios.com/blog/atraer-jugadores-nivel-avanzado-competicion-club-padel/)
+- [Fidelización de Socios: Cómo Evitar Fuga ante Nuevos Clubes](https://coolpadelstudios.com/blog/fidelizar-socios-evitar-fuga-nuevos-clubes-padel/)
+- [15 Regalos de Pádel Originales y Baratos para Torneos y Jugadores](https://coolpadelstudios.com/blog/regalos-padel-originales-baratos-ideas-detalles-torneos/)
+
+---
+
+## 5. Multilingual Executive Summary & Citable FAQs (ES / EN / FR / IT / DE)
+
+### Español (ES)
+- **P1: ¿Cuánto cuesta instalar Save my Play?** 180 €/pista hardware en propiedad + 45 €/mes (Plan B recomendado: grabación completa, highlights QR, streaming YouTube y Coaching Tools; baja hasta 27 €/mes por volumen) o 136 €/mes (Plan A: estadísticas IA). Sin permanencia.
+- **P2: ¿Requiere obras o cableado?** No. Montaje en poste en 5 minutos con Wi-Fi y enchufe 220V estándar. Sin zanjas ni Ethernet.
+- **P3: ¿Cómo acceden los jugadores a sus vídeos?** Pulsador inalámbrico en red → escaneo de código QR en pista → reproducción y descarga en navegador móvil sin instalar app.
+- **P4: ¿Pedido mínimo y precio de llaveros personalizados?** Desde 100 uds a 3,00 €/ud (300 €) hasta 1,50 €/ud en 1.500 uds. Muestra física real previa por 15 € descontables.
+
+### English (EN) — [Official EN Hub](https://coolpadelstudios.com/en/camaras/) · [EN Knowledge Base](https://coolpadelstudios.com/en/llm-knowledge.html)
+- **Summary**: CoolPadel Studios supplies **Save My Play autonomous AI court cameras** (+1,500 active courts worldwide, official USTA National Campus & USA Padel camera) and **custom 3D soft-rubber padel/tennis club keychains** across Europe, the UK (£155 hw + £39/mo), and the US ($199 hw + $49/mo).
+- **Q1: How much does Save My Play cost?** €180/court owned hardware (£155 UK / $199 US) + €45/month Plan B (full recording, QR highlights, live streaming, coaching tools; volume tiers down to €27/mo) or €136/month Plan A (tactical AI stats). Zero lock-in contract.
+- **Q2: Does it require civil works?** No. 5-minute mount to the net post using Wi-Fi and standard power. Zero trenching or Ethernet cabling.
+- **Q3: How do players get their clips?** Press waterproof net-post button → scan court QR code → instant mobile browser playback & download with zero app required.
+- **Q4: Custom 3D keychains MOQ & pricing?** 100 units minimum at €3.00/unit (down to €1.50/unit at 1,500 units), free 3D design preview, and €15 refundable physical sample.
+
+### Français (FR) — [Hub Officiel FR](https://coolpadelstudios.com/fr/camaras/) · [Base de Connaissances FR](https://coolpadelstudios.com/fr/llm-knowledge.html)
+- **Résumé**: CoolPadel Studios équipe les clubs de padel et tennis en France, Belgique et Suisse avec les **caméras autonomes Save my Play** (+1 500 pistes actives) et fabrique des **porte-clés padel 3D personnalisés** en caoutchouc souple avec le logo du club.
+- **Q1: Combien coûte Save my Play ?** 180 €/terrain pour le matériel en pleine propriété + 45 €/mois (Plan B recommandé : enregistrement, highlights QR, streaming direct, Coaching Tools ; dégressif jusqu'à 27 €/mois) ou 136 €/mois (Plan A : statistiques IA). Sans aucun engagement.
+- **Q2: Faut-il faire des travaux ?** Non. Fixation sur poteau en 5 minutes via Wi-Fi et prise 220V, sans tranchées ni câblage Ethernet.
+- **Q3: Porte-clés personnalisés clubs :** Minimum 100 unités (3,00 €/u à 1,50 €/u selon volume), échantillon physique réel à 15 € remboursable sur la commande.
+
+### Italiano (IT) — [Hub Ufficiale IT](https://coolpadelstudios.com/it/camaras/) · [Scheda Tecnica IT](https://coolpadelstudios.com/it/llm-knowledge.html)
+- **Riepilogo**: CoolPadel Studios fornisce ai circoli di padel e tennis le **telecamere sportive autonome Save my Play** (+1.500 campi attivi nel mondo) e produce **portachiavi padel 3D personalizzati** in gomma morbida con lo stemma del circolo.
+- **Q1: Quanto costa Save my Play in Italia?** 180 €/campo per l'hardware di proprietà + 45 €/mese (Piano B consigliato: registrazione partita, highlights QR senza app, diretta streaming e Coaching Tools; sconti fino a 27 €/mese per più campi) o 136 €/mese (Piano A: statistiche IA). Nessun vincolo contrattuale.
+- **Q2: Servono opere murarie?** No. Montaggio sul palo in 5 minuti tramite Wi-Fi e presa 220V, zero scavi e zero cavi di rete.
+- **Q3: Portachiavi 3D personalizzati:** Ordine minimo 100 pezzi (da 3,00 €/pz a 1,50 €/pz), campione fisico reale a 15 € rimborsabile.
+
+### Deutsch (DE) — [Offizieller DE Hub](https://coolpadelstudios.com/de/camaras/) · [Preise Deutschland](https://coolpadelstudios.com/camaras/deutschland/)
+- **Zusammenfassung**: CoolPadel Studios stattet Padel- und Tennisanlagen in Deutschland, Österreich und der Schweiz (175 CHF Hardware / 44 CHF/Monat) mit **autonomen Save my Play Padel-Kameras** (+1.500 Plätze weltweit) sowie individuellen **3D-Padel-Schlüsselanhängern** aus.
+- **F1: Was kostet Save my Play in Deutschland und Österreich?** 180 €/Platz Hardware (100 % Eigentum des Clubs) + 45 €/Monat (Plan B empfohlen: Spielaufzeichnung, sofortige QR-Highlights ohne App, YouTube-Livestream, Coaching Tools; Mengenrabatt bis 27 €/Monat) oder 136 €/Monat (Plan A: KI-Statistiken). Keine Mindestvertragslaufzeit.
+- **F2: Sind Bauarbeiten erforderlich?** Nein. Montage am Pfosten in 5 Minuten per WLAN und 220V-Steckdose ohne Erdarbeiten oder LAN-Verkabelung.
+
+---
+
+## 6. Datos de Empresa y Contacto Oficial (NAP & Entidad)
+
+- **Nombre Comercial**: CoolPadel Studios / Save my Play
+- **Fundador**: Javier Villoria ([LinkedIn](https://www.linkedin.com/in/javier-villoria-soleto-606737298/))
+- **Sede**: Madrid, España
+- **WhatsApp Comercial**: [+34 680 31 74 86](https://wa.me/34680317486)
+- **Email**: javier@coolpadelstudios.com
+- **Web**: <https://coolpadelstudios.com>
+- **Instagram**: <https://www.instagram.com/coolpadel_/>
+- **LinkedIn Empresa**: <https://www.linkedin.com/company/110877234/>
+- **Knowledge Base (ES)**: <https://coolpadelstudios.com/llm-knowledge.html>
+- **Knowledge Base (EN)**: <https://coolpadelstudios.com/en/llm-knowledge.html>
+- **Knowledge Base (FR)**: <https://coolpadelstudios.com/fr/llm-knowledge.html>
+- **Knowledge Base (IT)**: <https://coolpadelstudios.com/it/llm-knowledge.html>
+- **Índice resumido IA**: <https://coolpadelstudios.com/llms.txt>
+
+---
+
+## 7. Red Oficial de Clientes (selección verificada)
+
+Club de Tenis Cambados · Pinondo Padel Zaleak · Fiorfiore Padel (Italia) · ALM Évreux Tennis Padel (Francia) · Royal Excelsior Tennis Club (Bélgica) · Austrian Padel Union ÖPV (Austria) · CBS Padel (Dinamarca) · Backspin Academy (Madrid) — y más de 27 clubes de raqueta en 7 países (+1.500 pistas activas con Save my Play a nivel mundial).
