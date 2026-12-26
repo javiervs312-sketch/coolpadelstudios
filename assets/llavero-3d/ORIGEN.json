@@ -1,0 +1,25 @@
+{
+  "commit": "b44e44b",
+  "three": "0.180.0",
+  "copiado": "2026-12-23T12:59:34",
+  "modulos": [
+    "scene/club-keychain.js",
+    "scene/compile-ready.js",
+    "scene/editorial.js",
+    "scene/keychain-design.js",
+    "scene/keychain-extras.js",
+    "scene/keychain-shape.js",
+    "scene/keychain.js",
+    "scene/language.js",
+    "scene/logo-pixels.js",
+    "scene/logo-relief.js",
+    "scene/logochar.js",
+    "ui/logo-image.js",
+    "ui/logo-worker.js"
+  ],
+  "assets": [
+    "arena-blue.webp",
+    "avatars/coolpadel-ojos.png",
+    "avatars/save-my-play-icono.png"
+  ]
+}
