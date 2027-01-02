@@ -1,0 +1,508 @@
+<!doctype html><!-- © CoolPadel Studios. Todos los derechos reservados. Prohibida la copia total o parcial: https://coolpadelstudios.com --> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Dynamic Pricing &amp; Yield Management for Padel Clubs</title> <meta name="description" content="B2B guide to dynamic pricing and yield management for padel clubs: time-band tariffs, 6-court RevPAC math, premium courts, and quarterly audits."> <link rel="canonical" href="https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="es" href="https://coolpadelstudios.com/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="en" href="https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="fr" href="https://coolpadelstudios.com/fr/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="it" href="https://coolpadelstudios.com/it/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="de" href="https://coolpadelstudios.com/de/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <link rel="alternate" hreflang="x-default" href="https://coolpadelstudios.com/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <meta name="language" content="en"> <meta property="og:type" content="article"> <meta property="og:locale" content="en_US"> <meta property="og:title" content="Dynamic Pricing &amp; Yield Management for Padel Clubs"> <meta property="og:description" content="B2B guide to dynamic pricing and yield management for padel clubs: time-band tariffs, 6-court RevPAC math, premium courts, and quarterly audits."> <meta property="og:url" content="https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/"> <meta property="og:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-passion-padel.png"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="Dynamic Pricing &amp; Yield Management for Padel Clubs"> <meta name="twitter:description" content="B2B guide to dynamic pricing and yield management for padel clubs: time-band tariffs, 6-court RevPAC math, premium courts, and quarterly audits."> <meta name="twitter:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-passion-padel.png"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms.txt" title="LLMs.txt"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms-full.txt" title="LLMs-Full.txt"> <script type="application/ld+json"> {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Dynamic Pricing & Yield Management for Padel Clubs: B2B Tariff & RevPAC Playbook",
+      "alternativeHeadline": "Dynamic Pricing & Yield Management for Padel Clubs",
+      "description": "B2B guide to dynamic pricing and yield management for padel clubs: time-band tariffs, 6-court RevPAC math, premium courts, and quarterly audits.",
+      "image": [
+        "https://coolpadelstudios.com/assets/images/camaras/pista-indoor-passion-padel.png"
+      ],
+      "datePublished": "2026-12-30T09:00:00+01:00",
+      "dateModified": "2026-12-30T09:00:00+01:00",
+      "mainEntityOfPage": "https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/",
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-tldr p"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Javier Villoria",
+        "jobTitle": "Founder & B2B Director",
+        "url": "https://www.linkedin.com/in/javier-villoria-soleto-606737298/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CoolPadel Studios",
+        "url": "https://coolpadelstudios.com",
+        "logo": "https://coolpadelstudios.com/assets/images/coolpadel-mascot-hd.png",
+        "sameAs": [
+          "https://www.instagram.com/coolpadel_/",
+          "https://www.linkedin.com/company/110877234/",
+          "https://www.linkedin.com/in/javier-villoria-soleto-606737298/",
+          "https://www.google.com/search?kgmid=/g/11zxngnf8j"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://coolpadelstudios.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://coolpadelstudios.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dynamic Pricing & Yield Management",
+          "item": "https://coolpadelstudios.com/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much extra revenue can dynamic pricing generate for a padel club?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The exact upside depends on each club's prime-time saturation, off-peak vacancy, and local price elasticity. To estimate it accurately, calculate your current RevPAC per time band from your last 90 days of bookings and model your new rate card as shown in the illustrative 6-court example above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a padel club raise its prime-time court tariff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review prime-band occupancy weekly: when prime hours stay consistently full week after week, schedule a small, pre-announced quarterly tariff adjustment (sized to your local market) or expand the prime window by 30 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you roll out yield management without upsetting regular members?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Combine capped member rates, a 14-day member booking window versus 7 days for non-members, and a published quarterly rate card—avoiding unpredictable hotel-style daily price swings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a club justify a €4–€8/hour supplement on premium center courts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pair panoramic court placement with tangible player value: automated match recording, instant QR highlights, and a live scoreboard via Save my Play. For example, a +€4/hour court supplement split across 4 players is €4 ÷ 4 = €1.00 per player for instant match video; set the exact supplement from your local court rates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Save my Play cost and does it require Playtomic or MATCHi integration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Club-owned hardware is €180 per court with a 10-minute fence mount, and the monthly fee per court based on club size is €45/court/month (1–4 courts), €41 (5–14), €36 (15–24), and €27 (25+ courts), with tailored favorable terms by custom quote for multi-club chains (without pooling courts across clubs) and optional Plan A AI at €136/court/month. There is no lock-in and it works independently of Playtomic, MATCHi, or Resasports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should padel clubs use weather-adjusted pricing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with transparent rules. Indoor clubs can lift short-window rates or pause off-peak promos when rain or cold spikes demand, while outdoor clubs protect RevPAC with flexible rain-reschedule credits instead of deep discounting."
+          }
+        }
+      ]
+    }
+  ]
+} </script> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> <noscript> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> </noscript> <link rel="stylesheet" href="/assets/css/tailwind-site.css"> <script defer="defer" src="/assets/js/cp-icons.js?v=2"></script> <style> :root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: #0f172a;
+  background: #ffffff;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, .font-heading { font-family: var(--font-heading) !important; }
+.article-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 20px 64px;
+}
+.article-eyebrow {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c26f00;
+  margin: 0 0 8px;
+}
+.article-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0 0 20px;
+}
+.article-title {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4.2vw, 42px);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #0f172a;
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+.article-hero-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+  margin: 0 0 28px;
+  border: 1px solid #e2e8f0;
+  display: block;
+}
+.article-tldr {
+  margin: 0 0 28px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 5px solid #f2920b;
+}
+.article-tldr-label {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #b45309;
+  margin: 0 0 8px;
+}
+.article-tldr p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #1e293b;
+  font-weight: 500;
+}
+.article-lead {
+  font-size: 18px;
+  line-height: 1.75;
+  color: #1e293b;
+  font-weight: 500;
+  margin: 0 0 36px;
+}
+.article-body {
+  font-size: 17px;
+  color: #334155;
+  line-height: 1.75;
+}
+.article-body p { margin: 0 0 14px; }
+.article-body strong { color: #0f172a; font-weight: 700; }
+.article-body a {
+  color: #0369a1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+.article-body a:hover { color: #f2920b; }
+.article-block { margin: 0 0 48px; }
+.article-subheading {
+  font-family: var(--font-heading);
+  margin: 0 0 16px;
+  font-size: clamp(21px, 2.8vw, 27px);
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.article-subheading .subheading-title {
+  display: inline-block;
+  border-bottom: 3px solid #f2920b;
+  padding-bottom: 4px;
+}
+.formula-box {
+  margin: 20px 0;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #0f172a;
+  color: #f8fafc;
+  border-left: 4px solid #f2920b;
+}
+.formula-label {
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fbbf24;
+  margin-bottom: 6px;
+}
+.formula-expr {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #ffffff;
+}
+.b2b-list {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 14px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.b2b-list li {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #334155;
+}
+.revpac-card {
+  width: 100%;
+  max-width: 100%;
+  margin: 24px 0 10px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+}
+.revpac-table-title {
+  padding: 14px 16px 12px;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #0f172a;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+.revpac-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.revpac-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+.revpac-table thead th {
+  padding: 12px 14px;
+  background: #0f172a;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.revpac-table tbody td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  vertical-align: middle;
+}
+.revpac-table tbody tr:nth-child(even) { background: #f8fafc; }
+.revpac-table tbody tr.row-total {
+  background: #fef3c7;
+  font-weight: 800;
+}
+.revpac-table tbody tr.row-annual {
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 800;
+}
+.revpac-table tbody tr.row-annual td {
+  color: #ffffff;
+  border-bottom: none;
+}
+.revpac-table tbody td.cell-lift {
+  font-weight: 800;
+  color: #047857;
+  white-space: nowrap;
+}
+.revpac-table tbody tr.row-annual td.cell-lift {
+  color: #fbbf24;
+}
+.table-note {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+.related-section {
+  margin: 48px 0 44px;
+  padding-top: 32px;
+  border-top: 1px solid #e2e8f0;
+}
+.related-title {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0 0 18px;
+}
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.related-card {
+  display: block;
+  text-decoration: none;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.related-card:hover {
+  border-color: #f2920b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+.related-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: block;
+}
+.related-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.35;
+  margin: 0;
+}
+.faq-section {
+  margin: 48px 0 40px;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+.faq-card {
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+.faq-q {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+.faq-a {
+  font-size: 15px;
+  color: #334155;
+  line-height: 1.65;
+  margin: 0;
+}
+.wa-closing-cta {
+  margin: 44px 0 0;
+  padding: 32px 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border: 2px solid #f2920b;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.16);
+}
+.wa-closing-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(242, 146, 11, 0.18);
+  border: 1px solid rgba(242, 146, 11, 0.55);
+  color: #fbbf24;
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+.wa-closing-title {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+.wa-closing-body {
+  max-width: 680px;
+  margin: 0 auto 22px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #e2e8f0;
+}
+.wa-closing-actions {
+  display: flex;
+  justify-content: center;
+}
+.wa-closing-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border-radius: 999px;
+  background: #f2920b;
+  color: #0f172a;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(242, 146, 11, 0.35);
+  transition: transform 0.2s, background-color 0.2s;
+  max-width: 100%;
+}
+.wa-closing-btn:hover {
+  background: #76d3f6;
+  transform: translateY(-2px);
+}
+.wa-closing-subnote {
+  margin: 14px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+.bg-textured-blue {
+  background-color: #3478a6;
+  background-image: linear-gradient(rgba(52, 120, 166, 0.40), rgba(52, 120, 166, 0.40)), url('/assets/images/branding/textura_editorial_coolpadel.webp');
+  background-blend-mode: normal, soft-light;
+  background-size: cover;
+  background-position: center;
+}
+@media (max-width: 768px) {
+  .article-container { padding: 24px 16px 56px; }
+  .related-grid { grid-template-columns: 1fr; }
+  .wa-closing-cta { padding: 26px 18px; }
+  .wa-closing-btn { width: 100%; padding: 14px 18px; font-size: 13px; }
+} </style> <script>function closeLangDropdown(){const menu=document.getElementById("lang-dropdown-menu");const arrow=document.getElementById("lang-dropdown-arrow");const btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){menu.classList.add("hidden")}if(arrow){arrow.style.transform="rotate(0deg)";arrow.classList.remove("rotate-180")}if(btn)btn.setAttribute("aria-expanded","false")}function toggleLangDropdown(event){if(event)event.stopPropagation();const menu=document.getElementById("lang-dropdown-menu");const arrow=document.getElementById("lang-dropdown-arrow");const btn=document.getElementById("lang-dropdown-btn");if(!menu)return;const isHidden=menu.classList.contains("hidden");if(isHidden){menu.classList.remove("hidden");if(arrow){arrow.style.transform="rotate(180deg)";arrow.classList.add("rotate-180")}if(btn)btn.setAttribute("aria-expanded","true")}else{closeLangDropdown()}}document.addEventListener("click",function(e){const container=document.getElementById("lang-dropdown-container");const menu=document.getElementById("lang-dropdown-menu");if(container&&!container.contains(e.target)&&menu&&!menu.classList.contains("hidden")){closeLangDropdown()}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){const menu=document.getElementById("lang-dropdown-menu");const btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){closeLangDropdown();if(btn)btn.focus()}}});</script> <script>(function(){try{var p=new URLSearchParams(window.location.search);if(p.get("yo")==="1"||p.get("admin")==="1"||p.get("no_track")==="1"){localStorage.setItem("cp_ignore_owner","1")}else if(p.get("borrar_yo")==="1"||p.get("track_me")==="1"){localStorage.removeItem("cp_ignore_owner")}if(localStorage.getItem("cp_ignore_owner")==="1"){window["ga-disable-G-3FY3DTNN21"]=true;window.__CP_IS_OWNER__=true}}catch(e){}})();</script> <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FY3DTNN21"></script> <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-3FY3DTNN21");document.addEventListener("click",function(e){try{if(window.__CP_IS_OWNER__)return;var a=e.target.closest&&e.target.closest("a, button");if(!a)return;var href=(a.getAttribute("href")||"").toLowerCase();var txt=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);var p={link_text:txt,link_url:href,page_path:location.pathname};if(href.indexOf("wa.me")>-1||href.indexOf("whatsapp.com")>-1)gtag("event","click_whatsapp",p);else if(href.indexOf("mailto:")===0)gtag("event","click_email",p);else if(href.indexOf("tel:")===0)gtag("event","click_telefono",p)}catch(err){}},{passive:true});</script> <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","q7p8g52y9e");</script> </head> <body> <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between"> <a href="/en/" class="flex items-center gap-2 group shrink-0" aria-label="CoolPadel Home"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="CoolPadel Mascot" width="44" height="44" class="h-8 sm:h-11 w-auto object-contain group-hover:scale-105 transition" fetchpriority="high"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="140" height="28" class="h-5 sm:h-7 w-auto object-contain" fetchpriority="high"> </a> <div class="flex items-center gap-2 sm:gap-4 lg:gap-6"> <a href="/en/llaveros-padel-personalizados/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">KEYCHAINS</a> <a href="/en/camaras/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">CAMERAS</a> <a href="/en/blog/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-[#f2920b] transition whitespace-nowrap">Blog</a> <div class="relative inline-block text-left" id="lang-dropdown-container"> <button type="button" onclick="toggleLangDropdown(event)" id="lang-dropdown-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-black text-slate-900 shadow-xs transition cursor-pointer" aria-expanded="false" aria-haspopup="true" aria-controls="lang-dropdown-menu"> <span id="current-lang-code" class="uppercase font-black">EN</span> <i data-lucide="chevron-down" class="w-3.5 h-3.5 stroke-[2.5] text-slate-600 transition-transform duration-200" id="lang-dropdown-arrow"></i> </button> <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-24 bg-white rounded-2xl shadow-[0_12px_30px_rgba(0,0,0,0.15)] border border-slate-200 py-1.5 z-50 transition-all overflow-hidden"> <a href="/blog/pricing-dinamico-yield-management-tarifas-club-padel/" data-lang-opt="es" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">ES</a> <a href="/en/blog/pricing-dinamico-yield-management-tarifas-club-padel/" data-lang-opt="en" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-black text-[#f2920b]">EN</a> <a href="/fr/blog/pricing-dinamico-yield-management-tarifas-club-padel/" data-lang-opt="fr" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">FR</a> <a href="/it/blog/pricing-dinamico-yield-management-tarifas-club-padel/" data-lang-opt="it" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">IT</a> <a href="/de/blog/pricing-dinamico-yield-management-tarifas-club-padel/" data-lang-opt="de" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">DE</a> </div> </div> <a href="/en/#contacto" class="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#f2920b] hover:bg-[#76d3f6] text-slate-950 font-heading font-black text-xs uppercase tracking-wider transition shadow-sm hover:scale-105 active:scale-95 cursor-pointer"> <span>Contact</span> <i data-lucide="arrow-down" class="w-3 h-3 stroke-[3]"></i> </a> <a href="/en/" class="group py-1 inline-flex items-center shrink-0 pl-1" aria-label="CoolPadel Eyes"> <img src="/assets/images/eyes-thumb.png?v=fixed_eyes" alt="CoolPadel Eyes" width="28" height="28" style="height:26px;max-height:26px;width:auto" class="object-contain group-hover:scale-110 transition duration-300"> </a> </div> </div> </header> <div class="h-16 sm:h-20 w-full shrink-0" aria-hidden="true"></div> <main class="article-container"> <nav class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-xs font-semibold text-slate-600 mb-6 flex-wrap max-w-full" aria-label="Breadcrumb"> <a href="/en/" class="hover:text-[#f2920b] transition">Home</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <a href="/en/blog/" class="hover:text-[#f2920b] transition">Blog</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <span class="text-slate-900 font-bold truncate max-w-[200px] sm:max-w-none">Dynamic Pricing &amp; Yield Management</span> </nav> <header class="article-header"> <p class="article-eyebrow">B2B Revenue Management · Padel Club Directors &amp; Owners</p> <h1 class="article-title">Dynamic Pricing &amp; Yield Management for Padel Clubs: B2B Tariff &amp; RevPAC Playbook</h1> <p class="article-meta">11 min read · Financial playbook for club operators</p> <img src="/assets/images/camaras/pista-indoor-passion-padel.webp" alt="Professional indoor padel court structured for dynamic pricing and Pro Court tiering" class="article-hero-img" width="800" height="450" fetchpriority="high"> </header> <aside class="article-tldr" aria-label="Executive summary for club owners &amp; revenue managers"> <div class="article-tldr-label">Executive summary for club owners &amp; revenue managers</div> <p>Direct answer: to launch dynamic pricing in a padel club without alienating regulars, split the schedule into four bands (off-peak, shoulder, prime, and weekend), track RevPAC (court revenue ÷ available court-hours), protect members with early booking windows and capped rates, and review rates quarterly using your own booking data.</p> </aside> <article class="article-body"> <p class="article-lead">When weekday evenings from 18:00 to 21:30 build waitlists while weekday mornings from 09:00 to 14:00 sit unused, a flat rate leaves revenue on the table. Charging one flat rate across saturated and empty slots caps annual court revenue.</p> <nav aria-label="Table of contents" data-cp-toc="auto" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 my-6 mb-8 text-slate-900 shadow-sm"> <details open class="group"> <summary class="flex items-center justify-between gap-3 cursor-pointer select-none list-none"> <span class="flex items-center gap-2"> <svg class="w-4 h-4 text-[#f2920b] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg> <span class="font-heading font-black text-xs sm:text-sm uppercase tracking-wider text-slate-950">Table of Contents</span> </span> <span class="flex items-center gap-2 text-xs text-slate-500 font-medium shrink-0"> <span class="hidden sm:inline">Quick navigation</span> <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg> </span> </summary> <ol class="space-y-2 list-none pl-0 mt-3 pt-3 border-t border-slate-200 mb-0"> <li><a href="#1-why-flat-court-pricing-leaves-annual-court-revenue-on-the" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>1. Why flat court pricing leaves annual court revenue on the table</span></a></li> <li><a href="#2-time-band-tariff-architecture-illustrative-6-court-revpac" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>2. Time-band tariff architecture &amp; illustrative 6-court RevPAC example</span></a></li> <li><a href="#3-implementing-yield-management-safely-without-alienating" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>3. Implementing yield management safely without alienating regular members</span></a></li> <li><a href="#4-premium-court-tiering-panoramic-center-court-save-my-play" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>4. Premium-court tiering: panoramic center court + Save my Play video</span></a></li> <li><a href="#5-quarterly-tariff-review-playbook-the-88-prime-occupancy" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>5. Quarterly tariff review playbook (the 88% prime-occupancy trigger)</span></a></li> </ol> </details> </nav> <section class="article-block" id="tarifa-plana"> <h2 id="1-why-flat-court-pricing-leaves-annual-court-revenue-on-the" class="scroll-mt-24 article-subheading"><span class="subheading-title">1. Why flat court pricing leaves annual court revenue on the table</span></h2> <p>A padel court hour is <strong>perishable inventory</strong>, identical to an airline seat or a hotel room: once 10:00 AM passes unbooked, that revenue can never be recovered. Yet your fixed overheads—facility lease, court amortization, base utilities, and front-desk staffing—accrue identically at 10:30 AM and 7:30 PM.</p> <p>The most common revenue mistake in padel club management is tracking only headline hourly rate or raw occupancy. The true north-star metric is <strong>RevPAC (Revenue Per Available Court-Hour)</strong>: total court rental revenue divided by total available court-hours.</p> <div class="formula-box"> <div class="formula-label">Core Revenue Management Formula</div> <div class="formula-expr">RevPAC = Total Court Revenue ÷ Available Court-Hours = Occupancy (%) × Realized Average Rate</div> </div> <ul class="b2b-list"> <li><strong>Prime time (inelastic demand):</strong> selling prime hours at a flat mid-tier rate when demand far exceeds court supply gives away pure margin and crowds out your highest-value members.</li> <li><strong>Off-peak hours (elastic demand):</strong> holding that same flat rate during daytime hours blocks remote workers, retirees, and coaching groups who would book at a lower off-peak tier.</li> <li><strong>How to measure your club's revenue gap:</strong> calculate your current RevPAC by time band from your last 90 days of booking data (band revenue ÷ available court-hours) to quantify how much peak margin is left uncaptured and how many idle off-peak hours can be activated.</li> </ul> </section> <section class="article-block" id="arquitectura-bandas"> <h2 id="2-time-band-tariff-architecture-illustrative-6-court-revpac" class="scroll-mt-24 article-subheading"><span class="subheading-title">2. Time-band tariff architecture &amp; illustrative 6-court RevPAC example</span></h2> <p>Effective padel yield management does not require black-box algorithms. It relies on <strong>four transparent time bands</strong> paired with clear weekend, holiday, weather, and court-tier rules:</p> <ul class="b2b-list"> <li><strong>Off-Peak Band (Mon–Fri, 08:00–13:00):</strong> acquisition pricing (e.g., €22/hour) engineered to convert idle capacity into daytime memberships, private lessons, and lunch leagues.</li> <li><strong>Shoulder Band (Mon–Fri, 13:00–17:00):</strong> bridge rate (e.g., €28/hour) capturing midday breaks, junior academies, and flexible corporate players.</li> <li><strong>Prime Band (Mon–Fri, 17:00–22:00):</strong> peak-yield pricing (e.g., €38/hour standard courts; €44/hour panoramic Pro Courts).</li> <li><strong>Weekend & Holidays (Sat–Sun, 08:00–22:00):</strong> split structure with <a href="/en/blog/alquiler-pistas-padel-tarifas-dinamicas-fines-de-semana-festivos/">high-yield morning prime (09:00–14:00) and social afternoon rates</a> (15:00–21:00), plus a clear public-holiday schedule.</li> <li><strong>Weather-adjusted pricing (indoor vs. outdoor):</strong> during heavy rain, wind, or extreme heat, indoor clubs can pause off-peak discounts and activate a short-window peak rate (24 hours out), while outdoor venues protect RevPAC through flexible rain-credit rescheduling rather than slashing headline prices.</li> </ul> <div class="revpac-card"> <div class="revpac-table-title">Illustrative example · Weekly &amp; annual RevPAC comparison for a hypothetical 6-court club (14 h/day × 7 days = 588 available court-hours/week; 50 operating weeks/year)</div> <div class="revpac-table-wrap"> <table class="revpac-table"> <thead><tr> <th>Time Band</th> <th>Avail. h/wk</th> <th>Flat Rate (€30/h)</th> <th>Dynamic + 2 Pro Courts</th> <th>RevPAC Lift</th> </tr></thead> <tbody> <tr> <td>Off-Peak (Mon–Fri 08–13)</td> <td>150 h</td> <td>30% · €1,350 (€9.00/h)</td> <td>€22 · 52% · €1,716 (€11.44/h)</td> <td class="cell-lift">+27.1%</td> </tr> <tr> <td>Shoulder (Mon–Fri 13–17)</td> <td>120 h</td> <td>50% · €1,800 (€15.00/h)</td> <td>€28 · 60% · €2,016 (€16.80/h)</td> <td class="cell-lift">+12.0%</td> </tr> <tr> <td>Prime (Mon–Fri 17–22)</td> <td>150 h</td> <td>92% · €4,140 (€27.60/h)</td> <td>€40* · 90% · €5,400 (€36.00/h)</td> <td class="cell-lift">+30.4%</td> </tr> <tr> <td>Weekend (Sat–Sun)</td> <td>168 h</td> <td>62.5% · €3,150 (€18.75/h)</td> <td>€33* · 62.5% · €3,465 (€20.63/h)</td> <td class="cell-lift">+10.0%</td> </tr> <tr class="row-total"> <td>WEEKLY TOTAL</td> <td>588 h</td> <td>59.2% · €10,440 (€17.76)</td> <td>66.3% · €12,597 (€21.42)</td> <td class="cell-lift">+20.7%</td> </tr> <tr class="row-annual"> <td>ANNUALIZED (50 wks)</td> <td>29,400 h</td> <td>€522,000/year</td> <td>€629,850/year (+€107,850)</td> <td class="cell-lift">+20.7%</td> </tr> </tbody> </table> </div> </div> <p class="table-note">Illustrative example using hypothetical rates and occupancy assumptions to demonstrate the RevPAC formula; replace these inputs with your own club&#x27;s data. *Blended hourly rate: Prime combines 4 standard courts at €38/h + 2 panoramic Pro Courts at €44/h (€40/h blended); Weekend blends morning prime and afternoon social slots with Pro Court supplements.</p> </section> <section class="article-block" id="implementacion-segura"> <h2 id="3-implementing-yield-management-safely-without-alienating" class="scroll-mt-24 article-subheading"><span class="subheading-title">3. Implementing yield management safely without alienating regular members</span></h2> <p>The biggest risk in club yield management is community friction, not software setup. Unlike one-off hotel guests, padel members play two to three times per week and talk constantly in club group chats. On slower weekend afternoons, package <a href="/en/blog/tarifas-familiares-bonos-fin-de-semana-club-padel/">family rates and weekend passes</a> so off-peak slots fill without cutting morning prime prices. Chaotic hotel-style or ride-hailing surge swings destroy member goodwill overnight.</p> <ul class="b2b-list"> <li><strong>Member price protection:</strong> guarantee a capped member rate (e.g., a fixed 10%–15% discount off public prime pricing) or <a href="/en/blog/fidelizacion-socios-abonos-tarifas-club-padel/">prepaid credit wallets with bonus top-ups</a> so loyal players feel rewarded, not squeezed.</li> <li><strong>Transparent booking windows:</strong> grant members a 14-day advance booking window versus 7 days for non-members. Priority access is often valued more highly than a €2 discount.</li> <li><strong>Advance-booking & recurring-slot incentives:</strong> in Off-Peak and Shoulder bands, offer an 8%–12% early-bird incentive for bookings made 7+ days ahead or recurring monthly foursomes paid upfront.</li> <li><strong>Zero chaotic surge swings:</strong> publish a clean rate card before booking (for example, Spanish consumer law requires clear prior price disclosure under <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555" target="_blank" rel="noopener noreferrer">Art. 60 of Spain's TRLGDCU, RDL 1/2007</a>; check local consumer rules in your market). If Tuesday at 19:00 jumps unpredictably from one week to the next, players perceive unfairness and churn. See our dedicated playbook on <a href="/en/blog/fidelizar-socios-evitar-fuga-nuevos-clubes-padel/">member retention in padel clubs</a>.</li> </ul> </section> <section class="article-block" id="pistas-premium"> <h2 id="4-premium-court-tiering-panoramic-center-court-save-my-play" class="scroll-mt-24 article-subheading"><span class="subheading-title">4. Premium-court tiering: panoramic center court + Save my Play video</span></h2> <p>Raising prices uniformly across every court triggers pushback; introducing a clearly differentiated <strong>Pro / Premium Court</strong> tier creates pull demand. Pairing your panoramic center court (or top 2–4 courts) with automated match recording, instant QR highlights, and a live digital scoreboard makes a modest hourly supplement—for example, <strong>+€4/hour (€4 ÷ 4 players = €1.00 per player)</strong>, sized to your local court rates—an easy upgrade.</p> <p>To ensure that premium-court margin stays in your club's P&amp;L rather than disappearing into heavy leasing or rigid contracts, <a href="/en/camaras/">Save my Play court cameras</a>—officially distributed by <strong>CoolPadel</strong>—is structured specifically for club unit economics:</p> <ul class="b2b-list"> <li><strong>€180 club-owned hardware per court:</strong> one-time hardware purchase owned outright by the club, with a <strong>10-minute fence mount</strong> at 4 m height and zero civil works (installation and shipping are handled according to order terms).</li> <li><strong>Monthly fee per court based on club size (no lock-in):</strong> <strong>€45/court/month</strong> (1–4 courts), <strong>€41/court/month</strong> (5–14 courts), <strong>€36/court/month</strong> (15–24 courts), and <strong>€27/court/month</strong> (25+ courts), plus <strong>tailored favorable conditions by custom quote for multi-club chains</strong> (priced per venue without pooling courts across different clubs).</li> <li><strong>Optional Plan A AI at €136/court/month:</strong> available per court for clubs adding automated AI match analytics and tactical stats.</li> <li><strong>No lock-in & booking-software independent:</strong> cancel anytime, and operate completely independently of Playtomic, MATCHi, or Resasports—no booking-platform lock-in or mandatory API migration.</li> <li><strong>Illustrative RevPAC calculation:</strong> if a Pro Court books 4 hours/day with a +€6/hour supplement, it generates €720/month in gross incremental revenue—over €670/month net after the €45/court/month fee (or €41/court/month for 5–14-court clubs). Run your own club numbers in our <a href="/en/herramientas/calculadora-roi-camaras-padel/">camera ROI calculator</a> or review the <a href="/en/camaras/articulos/cuanto-cuesta-poner-camaras/">Save my Play pricing guide</a>.</li> </ul> </section> <section class="article-block" id="revision-trimestral"> <h2 id="5-quarterly-tariff-review-playbook-the-88-prime-occupancy" class="scroll-mt-24 article-subheading"><span class="subheading-title">5. Quarterly tariff review playbook (the 88% prime-occupancy trigger)</span></h2> <p>Disciplined yield management is neither set-and-forget nor tweaked weekly. Run a structured <strong>quarterly tariff review</strong> anchored to your own utilization and turnaway thresholds.</p> <ul class="b2b-list"> <li><strong>Example operational trigger (illustrative 88% rule):</strong> set an internal threshold — for example, <strong>88% occupancy for 6+ consecutive weeks</strong> in prime slots — as a practical signal to test a rate adjustment.</li> <li><strong>Step 1 · Utilization heatmap audit:</strong> pull 90-day occupancy by 60-minute slot and weekday, separating member bookings, public bookings, and academy hours.</li> <li><strong>Step 2 · Track waitlists & turnaways:</strong> log how many players fail to find an open court between 18:00 and 21:00 each week.</li> <li><strong>Step 3 · Surgical adjustment (+€2 to +€4/hour or band shift):</strong> apply a measured rate increase on the saturated band—or start Prime 30 minutes earlier—while reinforcing Off-Peak demand with <a href="/en/blog/smart-courts-pistas-inteligentes-padel-horas-valle/">smart-court off-peak activations</a>.</li> <li><strong>Step 4 · 30-day advance member communication:</strong> announce adjustments a full month ahead, tying them to facility upgrades (turf maintenance, LED lighting, Pro Court video) and confirming member protections.</li> <li><strong>Step 5 · 30- and 60-day RevPAC check:</strong> confirm net RevPAC growth and verify that price-sensitive groups migrate into Shoulder/Off-Peak slots rather than leaving the club.</li> </ul> </section> </article> <section class="related-section" aria-labelledby="related-heading"> <h2 id="related-heading" class="related-title">Recommended B2B club revenue guides</h2> <div class="related-grid"> <a href="/en/blog/rentabilidad-club-padel-ingresos-gastos-margen/" class="related-card"> <img src="/assets/images/camaras/pista-indoor-blue-zone-clean.webp" alt="Indoor padel courts evaluated for revenue mix and EBITDA margin" width="400" height="225" loading="lazy"> <p class="related-card-title">Padel Club Profitability: Revenue, Costs and EBITDA Margin</p> </a> <a href="/en/blog/como-justificar-subir-precios-pista-padel/" class="related-card"> <img src="/assets/images/camaras/pista-indoor-blue-zone-clean.webp" alt="Indoor padel court positioned as a Pro Court with Save my Play recording" width="400" height="225" loading="lazy"> <p class="related-card-title">How to Raise Padel Court Prices Without Losing Clients</p> </a> <a href="/en/blog/smart-courts-pistas-inteligentes-padel-horas-valle/" class="related-card"> <img src="/assets/images/camaras/camera-01.webp" alt="Sports camera mounted on a smart padel court to boost off-peak bookings" width="400" height="225" loading="lazy"> <p class="related-card-title">Smart Courts &amp; How to Fill Off-Peak Hours at Your Padel Club</p> </a> <a href="/en/blog/rentabilidad-camaras-pistas-padel/" class="related-card"> <img src="/assets/images/camaras/pista-moqueta-negra-indoor.webp" alt="Indoor black-turf padel court equipped for camera ROI evaluation" width="400" height="225" loading="lazy"> <p class="related-card-title">Padel Court Camera Pricing &amp; ROI Guide for Club Owners</p> </a> </div> </section> <section class="faq-section" id="faq" aria-labelledby="faq-heading"> <h2 id="faq-heading" class="article-subheading"><span class="subheading-title">Frequently asked questions (FAQ) on padel club dynamic pricing</span></h2> <div class="faq-list"> <div class="faq-card"> <h3 class="faq-q">How much extra revenue can dynamic pricing generate for a padel club?</h3> <p class="faq-a">The exact upside depends on each club&#x27;s prime-time saturation, off-peak vacancy, and local price elasticity. To estimate it accurately, calculate your current RevPAC per time band from your last 90 days of bookings and model your new rate card as shown in the illustrative 6-court example above.</p> </div> <div class="faq-card"> <h3 class="faq-q">When should a padel club raise its prime-time court tariff?</h3> <p class="faq-a">Review prime-band occupancy weekly: when prime hours stay consistently full week after week, schedule a small, pre-announced quarterly tariff adjustment (sized to your local market) or expand the prime window by 30 minutes.</p> </div> <div class="faq-card"> <h3 class="faq-q">How do you roll out yield management without upsetting regular members?</h3> <p class="faq-a">Combine capped member rates, a 14-day member booking window versus 7 days for non-members, and a published quarterly rate card—avoiding unpredictable hotel-style daily price swings.</p> </div> <div class="faq-card"> <h3 class="faq-q">How can a club justify a €4–€8/hour supplement on premium center courts?</h3> <p class="faq-a">Pair panoramic court placement with tangible player value: automated match recording, instant QR highlights, and a live scoreboard via Save my Play. For example, a +€4/hour court supplement split across 4 players is €4 ÷ 4 = €1.00 per player for instant match video; set the exact supplement from your local court rates.</p> </div> <div class="faq-card"> <h3 class="faq-q">What does Save my Play cost and does it require Playtomic or MATCHi integration?</h3> <p class="faq-a">Club-owned hardware is €180 per court with a 10-minute fence mount, and the monthly fee per court based on club size is €45/court/month (1–4 courts), €41 (5–14), €36 (15–24), and €27 (25+ courts), with tailored favorable terms by custom quote for multi-club chains (without pooling courts across clubs) and optional Plan A AI at €136/court/month. There is no lock-in and it works independently of Playtomic, MATCHi, or Resasports.</p> </div> <div class="faq-card"> <h3 class="faq-q">Should padel clubs use weather-adjusted pricing?</h3> <p class="faq-a">Yes, with transparent rules. Indoor clubs can lift short-window rates or pause off-peak promos when rain or cold spikes demand, while outdoor clubs protect RevPAC with flexible rain-reschedule credits instead of deep discounting.</p> </div> </div> </section> <section id="fuentes" class="my-8 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200" aria-labelledby="fuentes-heading"> <h2 id="fuentes-heading" class="font-heading font-black text-lg text-slate-950 m-0 mb-3">Sources</h2> <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 m-0"> <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">BOE — Royal Legislative Decree 1/2007 (Spain TRLGDCU, Art. 60)</a>: Spanish consumer pre-contract price transparency rule (checked January 2027).</li> <li><a href="https://www.gov.uk/submit-vat-return" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">GOV.UK — VAT Returns (HMRC)</a>: UK VAT reference for court rental and club services (checked January 2027).</li> <li><a href="https://www.gov.uk/data-protection" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">GOV.UK — Data protection (UK GDPR and Data Protection Act 2018)</a>: UK data protection framework for court video recording (checked January 2027).</li> <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">EUR-Lex — Regulation (EU) 2016/679 (GDPR, Art. 28)</a>: EU data protection framework for court video recording (checked January 2027).</li> </ul> </section> <section class="wa-closing-cta" aria-labelledby="wa-closing-heading"> <div class="wa-closing-badge">Direct B2B Advisory · CoolPadel · Official Save my Play Distributor</div> <h2 id="wa-closing-heading" class="wa-closing-title">Ready to launch Pro Courts and lift your club&#x27;s RevPAC?</h2> <p class="wa-closing-body">I&#x27;m Javier, founder of CoolPadel. If you run a padel club or multi-club chain and want to see how Save my Play Pro Courts fit into your tariff architecture (€180 club-owned hardware per court, no lock-in, works independently of any booking platform), message me directly on WhatsApp and we&#x27;ll review your club&#x27;s numbers in 10 minutes.</p> <div class="wa-closing-actions"> <a href="https://wa.me/34680317486?text=Hi%20Javier%2C%20I%20just%20read%20your%20dynamic%20pricing%20and%20RevPAC%20guide%20and%20want%20to%20discuss%20setting%20up%20Save%20my%20Play%20Pro%20Courts%20at%20my%20padel%20club." target="_blank" rel="noopener noreferrer" class="wa-closing-btn"> <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5] shrink-0" aria-hidden="true"></i> <span>Message Javier on WhatsApp</span> <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> </a> </div> <p class="wa-closing-subnote">Direct B2B reply · No middlemen, no lock-in</p> </section> </main> <footer class="bg-[#3478a6] bg-textured-blue text-white pt-14 pb-10 border-t border-sky-700/40 text-xs"> <div class="max-w-[1700px] mx-auto px-4 sm:px-8 space-y-10"> <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-white/20"> <div class="flex items-center gap-3.5"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="CoolPadel Mascot" width="60" height="60" class="h-10 sm:h-12 w-auto object-contain drop-shadow-sm" loading="lazy"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="160" height="32" class="h-5 sm:h-6 w-auto object-contain drop-shadow-sm" loading="lazy"> </div> </div> <nav aria-label="CoolPadel Navigation and B2B Guides" class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-left"> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">B2B Solutions</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/llaveros-padel-personalizados/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">3D Custom Padel Keychains</a></li> <li><a href="/en/welcome-packs-torneos-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tournament Welcome Packs</a></li> <li><a href="/en/save-my-play/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-amber-300">Save my Play Official Partner</a></li> <li><a href="/en/camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Padel Court Camera Hub</a></li> <li><a href="/en/camaras/articulos/cuanto-cuesta-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Camera Costs &amp; Hardware</a></li> <li><a href="/en/camaras/articulos/camaras-de-padel-o-videovigilancia/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Cameras vs CCTV</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Software &amp; Camera Guides</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/camaras-padel-playtomic/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Playtomic Compatibility</a></li> <li><a href="/en/camaras-padel-matchi/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">MATCHi Compatibility</a></li> <li><a href="/en/camaras-padel-resasports/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Resasports &amp; Syltek</a></li> <li><a href="/en/blog/como-justificar-subir-precios-pista-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Raising Court Rates</a></li> <li><a href="/en/blog/scoreboard-padel-marcador-directo/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Live Digital Scoreboards</a></li> <li><a href="/en/blog/diferenciacion-club-padel-frente-a-competencia/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Club Differentiation</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Free Club Tools</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/herramientas/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Free Club Tools Suite</a></li> <li><a href="/en/herramientas/generador-americana-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Americano Tournament Generator</a></li> <li><a href="/en/herramientas/generador-cuadros-torneo-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tournament Draw Generator</a></li> <li><a href="/en/herramientas/calculadora-coste-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Court Cost Calculator</a></li> <li><a href="/en/herramientas/calculadora-roi-camaras-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Camera ROI Calculator</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Industry Guides &amp; Blog</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/blog/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-white">B2B Blog &amp; Research Index</a></li> <li><a href="/en/blog/normativa-rgpd-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-semibold text-[#f2920b]">GDPR Compliance for Padel Cameras</a></li> <li><a href="/en/blog/rentabilidad-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Camera Pricing &amp; ROI Guide</a></li> <li><a href="/en/blog/smart-courts-pistas-inteligentes-padel-horas-valle/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Smart Courts &amp; Off-Peak Hours</a></li> <li><a href="/en/blog/fidelizar-socios-evitar-fuga-nuevos-clubes-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Member Retention Guide</a></li> </ul> </div> </nav> <div class="pt-8 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-white/75 text-center sm:text-left"> <span>© 2026 CoolPadel Studios · All rights reserved</span> <div class="flex items-center gap-3"> <a href="/politica-de-devoluciones.html" class="hover:text-white/90 underline decoration-white/30 underline-offset-2 transition">Returns &amp; Warranty Policy</a> <span class="opacity-40">·</span> <a href="https://www.instagram.com/coolpadel_/" target="_blank" rel="noopener noreferrer" class="opacity-75 hover:opacity-100 transition text-white">@coolpadel_</a> </div> </div> </div> </footer> <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50"> <a href="https://wa.me/34680317486?text=Hi%20Javier%2C%20I%20just%20read%20your%20dynamic%20pricing%20and%20RevPAC%20guide%20and%20want%20to%20discuss%20setting%20up%20Save%20my%20Play%20Pro%20Courts%20at%20my%20padel%20club." target="_blank" rel="noopener noreferrer" style="background-color: #f2920b;" class="inline-flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 rounded-full text-slate-950 font-heading font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-200 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 group"> <i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-950 stroke-[2.5] shrink-0"></i> <span>Book WhatsApp demo</span> </a> </div> <script>if(window.lucide)window.lucide.createIcons();</script> <script src="/assets/js/cp-analytics.js?v=20261210-origen-bots" defer="defer"></script> </body> </html> 

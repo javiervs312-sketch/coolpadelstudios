@@ -1,0 +1,437 @@
+<!doctype html><!-- © CoolPadel Studios. Todos los derechos reservados. Prohibida la copia total o parcial: https://coolpadelstudios.com --> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>SEPA Direct Debit &amp; Recurring Billing for Padel Clubs</title> <meta name="description" content="Automate padel club &amp; academy recurring billing: SEPA Core vs tokenized card-on-file, Day-0/3/7 dunning SOP, annual cash impact and court perks."> <link rel="canonical" href="https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="es" href="https://coolpadelstudios.com/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="en" href="https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="fr" href="https://coolpadelstudios.com/fr/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="it" href="https://coolpadelstudios.com/it/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="de" href="https://coolpadelstudios.com/de/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <link rel="alternate" hreflang="x-default" href="https://coolpadelstudios.com/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <meta name="language" content="en"> <meta property="og:type" content="article"> <meta property="og:title" content="SEPA Direct Debit &amp; Recurring Billing for Padel Clubs"> <meta property="og:description" content="Automate padel club &amp; academy recurring billing: SEPA Core vs tokenized card-on-file, Day-0/3/7 dunning SOP, annual cash impact and court perks."> <meta property="og:url" content="https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"> <meta property="og:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="SEPA Direct Debit &amp; Recurring Billing for Padel Clubs"> <meta name="twitter:description" content="Automate padel club &amp; academy recurring billing: SEPA Core vs tokenized card-on-file, Day-0/3/7 dunning SOP, annual cash impact and court perks."> <meta name="twitter:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms.txt" title="LLMs.txt"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms-full.txt" title="LLMs-Full.txt"> <script type="application/ld+json"> {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "SEPA Direct Debit & Recurring Billing for Padel Clubs",
+      "alternativeHeadline": "SEPA Direct Debit & Recurring Billing for Padel Clubs: Eliminating Failed-Payment Leakage",
+      "description": "Automate padel club & academy recurring billing: SEPA Core vs tokenized card-on-file, Day-0/3/7 dunning SOP, annual cash impact and court perks.",
+      "image": [
+        "https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"
+      ],
+      "datePublished": "2026-12-30T09:00:00+01:00",
+      "dateModified": "2027-01-02",
+      "mainEntityOfPage": "https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/",
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-tldr",
+          ".article-body p:first-of-type"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Javier Villoria",
+        "jobTitle": "Founder & B2B Director",
+        "url": "https://www.linkedin.com/in/javier-villoria-soleto-606737298/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CoolPadel Studios",
+        "url": "https://coolpadelstudios.com",
+        "logo": "https://coolpadelstudios.com/assets/images/coolpadel-mascot-hd.png",
+        "sameAs": [
+          "https://www.instagram.com/coolpadel_/",
+          "https://www.linkedin.com/company/110877234/",
+          "https://www.linkedin.com/in/javier-villoria-soleto-606737298/",
+          "https://www.google.com/search?kgmid=/g/11zxngnf8j"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://coolpadelstudios.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://coolpadelstudios.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEPA direct debit & recurring billing",
+          "item": "https://coolpadelstudios.com/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should a padel club choose SEPA Direct Debit Core or tokenized card-on-file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEPA Core delivers lower flat fees and lower involuntary churn for stable academy tuition and annual plans because IBANs do not expire. Tokenized cards confirm payment in seconds for mobile sign-ups and flexible passes. Many European clubs run SEPA for academies and cards for monthly memberships."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can we minimize SEPA Direct Debit returns?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Capture a timestamped digital SEPA mandate during onboarding, send a 48-hour pre-debit email showing the exact club name on bank statements, and enforce a clear 15-day cancellation notice before the renewal date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best workflow when a recurring charge fails on Day 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run an automated sequence: Day-0 WhatsApp and email retry link, Day-3 reminder with a one-click card or IBAN update form, and Day-7 automatic booking-app freeze until the overdue invoice is settled."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a club legally freeze court bookings when a member has an overdue balance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, provided your signed membership or academy terms clearly state the billing date, the 7-day grace window to resolve failed payments, and temporary booking suspension while an invoice remains overdue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we keep voluntary churn low once recurring billing is automated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anchor the membership around perks players use every week—priority booking, structured academy sessions, and Save my Play court highlights (€180 club-owned hardware per court and €27–€45/month per court depending on club volume)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Save my Play court cameras require integration with our billing or booking software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Save my Play works independently of Playtomic, MATCHi, or Resasports, mounts on the court fence in about 10 min without construction work, and operates separately from your payment gateway."
+          }
+        }
+      ]
+    }
+  ]
+} </script> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> <noscript> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> </noscript> <link rel="stylesheet" href="/assets/css/tailwind-site.css"> <script defer="defer" src="/assets/js/cp-icons.js?v=2"></script> <style> :root { --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; --font-heading: 'Outfit', sans-serif; }
+body { margin: 0; font-family: var(--font-sans); color: #0f172a; background: #ffffff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, .font-heading { font-family: var(--font-heading) !important; }
+.article-container { max-width: 820px; margin: 0 auto; padding: 48px 20px 80px; }
+.article-header { margin-bottom: 32px; }
+.back-link { display: inline-flex; align-items: center; gap: 8px; color: #64748b; font-size: 14px; font-weight: 600; text-decoration: none; margin-bottom: 24px; transition: color .2s; }
+.back-link:hover { color: #f2920b; }
+.article-title { font-family: var(--font-heading); font-size: clamp(30px, 4vw, 44px); font-weight: 900; line-height: 1.15; color: #0f172a; margin: 0 0 24px; letter-spacing: -0.02em; }
+.article-hero-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 16px; margin: 0 0 36px; border: 1px solid #e2e8f0; }
+.article-body { font-size: 18px; color: #334155; line-height: 1.75; }
+.article-body p { margin: 0 0 12px; }
+.article-block { margin: 0 0 56px; }
+.article-block:last-child { margin-bottom: 0; }
+.article-body strong { color: #0f172a; font-weight: 700; }
+.article-body a { color: #0284c7; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.article-body a:hover { color: #0369a1; }
+.article-subheading {
+  font-family: var(--font-heading);
+  margin: 32px 0 14px;
+  font-size: clamp(21px, 2.8vw, 26px);
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.article-subheading:first-child { margin-top: 0; }
+.article-subheading .subheading-title {
+  display: inline-block;
+  border-bottom: 3px solid #f2920b;
+  padding-bottom: 4px;
+}
+.list-item-line { margin: 8px 0; font-size: 18px; }
+.list-badge {
+  display: inline-block;
+  min-width: 28px;
+  font-weight: 900;
+  color: #f2920b;
+}
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 16px; margin: 32px 0; border: 1px solid #e2e8f0; }
+.video-wrapper iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border: 0; }
+.related-section { margin-top: 64px; padding-top: 40px; border-top: 1px solid #e2e8f0; }
+.related-title { font-family: var(--font-heading); font-size: 22px; font-weight: 800; color: #0f172a; margin: 0 0 20px; }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.related-card { display: block; text-decoration: none; border-radius: 12px; padding: 12px; border: 1px solid #e2e8f0; background: #fff; transition: all .2s; }
+.related-card:hover { border-color: #f2920b; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.related-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+.related-card-title { font-size: 14px; font-weight: 700; color: #0f172a; line-height: 1.35; margin: 0; }
+.cta-box { max-width: 860px; margin: 32px auto 0; padding: 20px 24px; border-radius: 16px; background: #ffffff; border: 2px solid #f2920b; box-shadow: 0 4px 16px rgba(15,23,42,.04); text-align: center; }
+.cta-box h2, .cta-box h3 { font-family: var(--font-heading); font-size: 23px; font-weight: 800; color: #0f172a; margin: 0 0 6px; }
+.cta-box p { max-width: 820px; margin: 2px auto 6px; font-size: 15px; color: #475569; line-height: 1.45; }
+
+.calendly-wrapper { max-width: 440px; margin: 8px auto 0; height: 282px; overflow: hidden; border-radius: 12px; border: 1px solid #e2e8f0; position: relative; }
+.calendly-inline-widget { width: 133% !important; height: 450px !important; min-width: 300px; margin-top: -55px !important; margin-left: 0 !important; border: 0 !important; transform: scale(0.75); transform-origin: top left; }
+@media (max-width: 768px) {
+  .related-grid { grid-template-columns: 1fr; }
+  .article-block { margin: 0 0 40px; }
+}
+
+
+.hub-hero { max-width: 1200px; margin: 8px auto 24px; text-align: center; }
+.hub-title { font-family: 'Outfit', Arial, sans-serif !important; max-width: none !important; margin: 0 0 10px !important; font-size: clamp(30px, 3.2vw, 45px) !important; font-weight: 900 !important; line-height: 1.08 !important; color: #0f172a !important; text-transform: uppercase; letter-spacing: -.04em; }
+.hub-eyebrow { margin: 0 auto; color: #334155; font-size: clamp(15px, 1.35vw, 18px); font-weight: 600; line-height: 1.5; max-width: 820px; }
+.article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0 0; }
+.article-card { color: #0f172a; text-decoration: none; }
+.article-card img { display: block; }
+.card-action:active { background: #76d3f6; transform: scale(.98); }
+.next-step { max-width: 860px; margin: 28px auto 24px; padding: 20px 24px; border: 2px solid #f2920b; border-radius: 16px; background: #ffffff; box-shadow: 0 6px 20px rgba(15,23,42,.04); text-align: center; }
+.next-step h2 { color: #0f172a; font-size: 23px; font-weight: 900; margin: 0 0 6px; letter-spacing: -0.02em; }
+.next-step p { max-width: 820px; margin: 2px auto 6px; font-size: 15px; line-height: 1.45; color: #334155; }
+.calendly-wrapper { max-width: 440px; margin: 8px auto 0; height: 282px; overflow: hidden; border-radius: 12px; border: 1px solid #e2e8f0; position: relative; }
+.calendly-inline-widget { width: 133% !important; height: 450px !important; min-width: 300px; margin-top: -55px !important; margin-left: 0 !important; border: 0 !important; transform: scale(0.75); transform-origin: top left; }
+@media (max-width: 1050px) { .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .hub-hero { margin: 18px auto 38px; text-align: left; } .hub-title { white-space: normal; } .intro { margin: 0; } .article-grid { grid-template-columns: 1fr; } }
+
+.intro-full-band {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: 20px;
+  margin-bottom: 2px;
+  background-color: #3478a6;
+  background-image: linear-gradient(rgba(52, 120, 166, 0.40), rgba(52, 120, 166, 0.40)), url('/assets/images/branding/textura_editorial_coolpadel.webp');
+  background-blend-mode: normal, soft-light;
+  background-size: cover;
+  background-position: center;
+  padding: 20px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.bg-textured-blue {
+  background-color: #3478a6;
+  background-image: linear-gradient(rgba(52, 120, 166, 0.40), rgba(52, 120, 166, 0.40)), url('/assets/images/branding/textura_editorial_coolpadel.webp');
+  background-blend-mode: normal, soft-light;
+  background-size: cover;
+  background-position: center;
+}
+.intro { max-width: 740px; margin: 0 auto; color: #ffffff; font-size: 17px; line-height: 1.55; text-align: center; }
+.intro p { margin: 0 0 14px; color: #ffffff !important; font-size: 17px !important; font-weight: 500; }
+.intro p:last-child { margin-bottom: 0; }
+
+  
+.playbook-table-card {
+  margin: 20px 0 24px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  overflow: hidden;
+}
+.playbook-table-caption {
+  padding: 11px 16px;
+  background: #fffbeb;
+  border-bottom: 1px solid #fde68a;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #78350f;
+}
+.playbook-table-caption strong {
+  color: #92400e;
+  font-family: var(--font-heading);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  margin-right: 6px;
+}
+.playbook-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #ffffff;
+}
+.playbook-table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.playbook-table thead tr {
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+.playbook-table th {
+  padding: 12px 16px;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: #0f172a;
+  white-space: nowrap;
+}
+.playbook-table td {
+  padding: 12px 16px;
+  border-top: 1px solid #e2e8f0;
+  color: #334155;
+  vertical-align: top;
+}
+.playbook-table td:first-child {
+  font-weight: 700;
+  color: #0f172a;
+}
+.playbook-table tr.summary-row td {
+  background: #fffbeb;
+  font-weight: 800;
+  color: #0f172a;
+  border-top: 2px solid #f2920b;
+}
+.sop-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin: 20px 0 24px;
+}
+@media (min-width: 640px) {
+  .sop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sop-card {
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+.sop-step {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background: rgba(242, 146, 11, 0.16);
+  color: #b45309;
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.sop-card h3 {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+.sop-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #334155;
+  margin: 0;
+}
+.wa-landing-cta {
+  margin: 44px 0 12px;
+  padding: 28px 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #08101c 0%, #0f172a 100%);
+  border: 2px solid #f2920b;
+  color: #ffffff;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16);
+}
+@media (min-width: 640px) {
+  .wa-landing-cta {
+    padding: 36px 34px;
+  }
+}
+.wa-landing-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  background: rgba(242, 146, 11, 0.18);
+  border: 1px solid rgba(242, 146, 11, 0.5);
+  color: #fbbf24;
+  font-family: var(--font-heading);
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+.wa-landing-cta h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 3vw, 29px);
+  font-weight: 900;
+  line-height: 1.2;
+  color: #ffffff;
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+.wa-landing-cta p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e2e8f0;
+  margin: 0 0 22px;
+  max-width: 680px;
+}
+.wa-landing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.wa-landing-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  border-radius: 9999px;
+  background: #25d366;
+  color: #052e16 !important;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 900;
+  text-decoration: none !important;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  max-width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+.wa-landing-btn:hover {
+  background: #4ade80;
+  transform: translateY(-1px);
+}
+.wa-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+  max-width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+.wa-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+@media (max-width: 480px) {
+  .wa-landing-btn,
+  .wa-secondary-btn {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+} </style> <script>function closeLangDropdown(){const menu=document.getElementById("lang-dropdown-menu");const arrow=document.getElementById("lang-dropdown-arrow");const btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){menu.classList.add("hidden")}if(arrow){arrow.style.transform="rotate(0deg)";arrow.classList.remove("rotate-180")}if(btn)btn.setAttribute("aria-expanded","false")}function toggleLangDropdown(event){if(event)event.stopPropagation();const menu=document.getElementById("lang-dropdown-menu");const arrow=document.getElementById("lang-dropdown-arrow");const btn=document.getElementById("lang-dropdown-btn");if(!menu)return;const isHidden=menu.classList.contains("hidden");if(isHidden){menu.classList.remove("hidden");if(arrow){arrow.style.transform="rotate(180deg)";arrow.classList.add("rotate-180")}if(btn)btn.setAttribute("aria-expanded","true")}else{closeLangDropdown()}}(function(){const handler=toggleLangDropdown;document.addEventListener("DOMContentLoaded",function(){window.toggleLangDropdown=handler})})();document.addEventListener("click",function(e){const container=document.getElementById("lang-dropdown-container");const menu=document.getElementById("lang-dropdown-menu");if(container&&!container.contains(e.target)&&menu&&!menu.classList.contains("hidden")){closeLangDropdown()}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){const menu=document.getElementById("lang-dropdown-menu");const btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){closeLangDropdown();if(btn)btn.focus()}}});</script> <script>(function(){try{var p=new URLSearchParams(window.location.search);if(p.get("yo")==="1"||p.get("admin")==="1"||p.get("no_track")==="1"){localStorage.setItem("cp_ignore_owner","1")}else if(p.get("borrar_yo")==="1"||p.get("track_me")==="1"){localStorage.removeItem("cp_ignore_owner")}if(localStorage.getItem("cp_ignore_owner")==="1"){window["ga-disable-G-3FY3DTNN21"]=true;window.__CP_IS_OWNER__=true}}catch(e){}})();</script> <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FY3DTNN21"></script> <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-3FY3DTNN21");document.addEventListener("click",function(e){try{if(window.__CP_IS_OWNER__)return;var a=e.target.closest&&e.target.closest("a, button");if(!a)return;var href=(a.getAttribute("href")||"").toLowerCase();var txt=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);var p={link_text:txt,link_url:href,page_path:location.pathname};if(href.indexOf("wa.me")>-1||href.indexOf("whatsapp.com")>-1)gtag("event","click_whatsapp",p);else if(href.indexOf("mailto:")===0)gtag("event","click_email",p);else if(href.indexOf("tel:")===0)gtag("event","click_telefono",p);else if(/\.pdf($|\?)/.test(href)||/dossier/i.test(href+" "+txt))gtag("event","descarga_dossier",p);else if(/demo|reuni[oó]n|meeting|calendly|agenda|r[eé]serv|prueba gratis|free trial/i.test(href+" "+txt))gtag("event","solicitar_demo",p)}catch(err){}},{passive:true});document.addEventListener("submit",function(e){try{if(window.__CP_IS_OWNER__)return;gtag("event","enviar_formulario",{form_id:e.target&&(e.target.id||e.target.name)||"",page_path:location.pathname})}catch(err){}},true);</script> <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","q7p8g52y9e");</script> </head> <body> <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs w-full"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between"> <a href="/en/" class="flex items-center gap-2 group shrink-0" aria-label="CoolPadel Home"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="CoolPadel Mascot" width="44" height="44" class="h-8 sm:h-11 w-auto object-contain group-hover:scale-105 transition" fetchpriority="high"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="140" height="28" class="h-5 sm:h-7 w-auto object-contain" fetchpriority="high"> </a> <div class="flex items-center gap-2 sm:gap-4 lg:gap-6"> <a href="/en/llaveros-padel-personalizados/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">KEYCHAINS</a> <a href="/en/camaras/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-[#f2920b] transition whitespace-nowrap">CAMERAS</a> <a href="/en/blog/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">Blog</a> <div class="relative inline-block text-left" id="lang-dropdown-container"> <button type="button" onclick="toggleLangDropdown(event)" id="lang-dropdown-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-black text-slate-900 shadow-xs transition cursor-pointer" aria-expanded="false" aria-haspopup="true"> <span id="current-lang-code" class="uppercase font-black">EN</span> <i data-lucide="chevron-down" class="w-3.5 h-3.5 stroke-[2.5] text-slate-600 transition-transform duration-200" id="lang-dropdown-arrow"></i> </button> <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-24 bg-white rounded-2xl shadow-[0_12px_30px_rgba(0,0,0,0.15)] border border-slate-200 py-1.5 z-50 transition-all overflow-hidden"> <a href="/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" data-lang-opt="es" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">ES</a> <a href="/en/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" data-lang-opt="en" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-black text-[#f2920b]">EN</a> <a href="/fr/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" data-lang-opt="fr" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">FR</a> <a href="/it/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" data-lang-opt="it" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">IT</a> <a href="/de/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" data-lang-opt="de" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">DE</a> </div> </div> <a href="/en/#contacto" class="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#f2920b] hover:bg-[#76d3f6] text-slate-950 font-heading font-black text-xs uppercase tracking-wider transition shadow-sm hover:scale-105 active:scale-95 cursor-pointer"> <span>Contact</span> <i data-lucide="arrow-down" class="w-3 h-3 stroke-[3]"></i> </a> <a href="/en/" class="group py-1 inline-flex items-center shrink-0 pl-1" aria-label="CoolPadel Eyes"> <img src="/assets/images/eyes-thumb.png?v=fixed_eyes" alt="CoolPadel Eyes" width="28" height="28" style="height:26px;max-height:26px;width:auto" class="object-contain group-hover:scale-110 transition duration-300"> </a> </div> </div> </header> <div class="h-16 sm:h-20 w-full shrink-0" aria-hidden="true"></div> <main class="article-container"> <nav class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-xs font-semibold text-slate-600 mb-6 flex-wrap" aria-label="Breadcrumb"> <a href="/en/" class="hover:text-[#f2920b] transition">Home</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <a href="/en/blog/" class="hover:text-[#f2920b] transition">Blog</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <span class="text-slate-900 font-bold truncate max-w-[240px] sm:max-w-none">SEPA direct debit &amp; recurring billing</span> </nav> <div class="article-header"> <h1 class="article-title">SEPA Direct Debit &amp; Recurring Billing for Padel Clubs: Eliminating Failed-Payment Leakage</h1> <img src="/assets/images/camaras/pista-indoor-blue-zone-clean.webp" alt="Indoor padel court at a club running automated recurring memberships and fixed court cameras" class="article-hero-img" width="800" height="450"> </div> <div class="article-body"> <aside class="article-tldr my-6 p-5 sm:p-6 rounded-2xl bg-amber-50 border border-slate-200 border-l-4" style="border-left-color:#f2920b;" aria-label="Executive summary for owners &amp; finance leads"> <div class="text-xs font-heading font-black uppercase tracking-wider text-[#f2920b] mb-2">Executive summary for owners &amp; finance leads</div> <p class="text-sm sm:text-base text-slate-800 leading-relaxed m-0">For UK padel clubs, automating monthly memberships and academy fees through <strong>Bacs Direct Debit</strong> cuts manual arrears and card-expiry churn, while members are protected by the <a href="https://www.directdebit.co.uk/direct-debit-guarantee/" target="_blank" rel="noopener noreferrer" class="underline decoration-slate-300 hover:text-[#f2920b]">Direct Debit Guarantee</a> (10 working days advance notice of amount/date changes and an immediate full refund from their bank if an error occurs). In Ireland and Eurozone clubs, <a href="https://www.ecb.europa.eu/paym/retail/sepa/html/index.en.html" target="_blank" rel="noopener noreferrer" class="underline decoration-slate-300 hover:text-[#f2920b]">UK Bacs Direct Debit (or SEPA Core in Ireland/EU)</a> applies with an 8-week authorized refund window (13 months if unauthorized).</p> </aside> <nav aria-label="Table of contents" data-cp-toc="auto" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 my-6 mb-8 text-slate-900 shadow-sm"> <details open class="group"> <summary class="flex items-center justify-between gap-3 cursor-pointer select-none list-none"> <span class="flex items-center gap-2"> <svg class="w-4 h-4 text-[#f2920b] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg> <span class="font-heading font-black text-xs sm:text-sm uppercase tracking-wider text-slate-950">Table of Contents</span> </span> <span class="flex items-center gap-2 text-xs text-slate-500 font-medium shrink-0"> <span class="hidden sm:inline">Quick navigation</span> <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg> </span> </summary> <ol class="space-y-2 list-none pl-0 mt-3 pt-3 border-t border-slate-200 mb-0"> <li><a href="#1-why-manual-monthly-transfers-and-reception-cash-create" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>1. Why manual monthly transfers and reception cash create revenue leakage and admin drag</span></a></li> <li><a href="#2-recurring-billing-comparison-for-padel-clubs-and-academies" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>2. Recurring billing comparison for padel clubs and academies</span></a></li> <li><a href="#3-automated-dunning-recovery-sop-day-0-day-3-day-7-and-15-day" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>3. Automated dunning &amp; recovery SOP (Day 0 / Day 3 / Day 7) and 15-day notice</span></a></li> <li><a href="#4-annual-cash-collection-impact-illustrative-scenario-for-a-6" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>4. Annual cash-collection impact: illustrative scenario for a 6-court club with 220 payers</span></a></li> <li><a href="#5-pairing-predictable-recurring-memberships-with-high" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>5. Pairing predictable recurring memberships with high-retention court perks</span></a></li> </ol> </details> </nav> <div class="article-block"> <p class="text-base sm:text-lg font-medium text-slate-700 leading-relaxed">In padel clubs with recurring programs, academy tuition and monthly memberships can provide predictable monthly cash flow. Yet when billing relies on manual transfers or reception payments, cash collection stalls during the first ten days of the month and front-desk staff spend valuable hours chasing overdue balances instead of serving players.</p> </div> <div class="article-block"> <h2 id="1-why-manual-monthly-transfers-and-reception-cash-create" class="scroll-mt-24 article-subheading"><span class="subheading-title">1. Why manual monthly transfers and reception cash create revenue leakage and admin drag</span></h2> <p>In clubs that still rely on monthly bank transfers or counter payments for academy squads and member subscriptions, the same bottleneck happens every billing cycle: players arrive minutes before class, reception avoids an awkward conversation in front of other members, and the invoice slips into next week.</p> <p>Those small delays compound into <strong>persistent uncollected revenue leakage</strong> across four operational failure points:</p> <p class="list-item-line"><span class="list-badge">01</span> <strong>Silent dropouts:</strong> academy students miss two sessions and never pay the current month because no automated debit ran on Day 1.</p> <p class="list-item-line"><span class="list-badge">02</span> <strong>Bank reconciliation blind spots:</strong> transfers sent from a spouse or parent account without a student reference require manual line-by-line matching.</p> <p class="list-item-line"><span class="list-badge">03</span> <strong>Administrative drag:</strong> sending individual WhatsApp reminders and logging receipts absorbs valuable staff hours every month as the recurring payer base grows.</p> <p class="list-item-line"><span class="list-badge">04</span> <strong>Front-desk friction:</strong> turning receptionists into debt collectors hurts hospitality and lowers pro-shop, cafe, and tournament upsells.</p> </div> <div class="article-block"> <h2 id="2-recurring-billing-comparison-for-padel-clubs-and-academies" class="scroll-mt-24 article-subheading"><span class="subheading-title">2. Recurring billing comparison for padel clubs and academies</span></h2> <p>Selecting the right payment rail depends on average ticket size, member profile (adult subscriptions vs junior academies), and reconciliation speed. The table below outlines an <strong>illustrative scenario</strong> comparing the four main models (actual fees depend on each bank or gateway contract):</p> <div class="playbook-table-card"> <div class="playbook-table-caption"><strong>Illustrative scenario</strong>Example comparison table to evaluate operational trade-offs and typical fee structures; exact pricing depends on each bank or gateway contract.</div> <div class="playbook-table-wrap overflow-x-auto" tabindex="0" role="region" aria-label="Scrollable data table"> <table class="playbook-table"> <thead><tr><th>Billing method</th><th>Gateway fees</th><th>Chargeback / return risk</th><th>Involuntary churn</th><th>Reconciliation speed</th></tr></thead> <tbody><tr><td>SEPA Direct Debit Core</td><td>€0.25–€0.60 per debit (or 0.5%–1.0% capped)</td><td>Medium: 8-week return window under valid mandate</td><td>Very low: IBANs do not expire every 3 years</td><td>Medium (2–5 business days for final settlement)</td></tr><tr><td>Tokenized Card-on-File (Stripe-style)</td><td>1.4%–1.9% + €0.25 per charge (EEA cards)</td><td>Low: formal dispute with signed recurring terms</td><td>Medium: card expirations and spending caps</td><td>Fast (instant authorization, 1–2 day payout)</td></tr><tr><td>Quarterly Upfront Pack</td><td>0.8%–1.5% on a single charge every 90 days</td><td>Very low: payment cleared before seat allocation</td><td>Low intra-quarter; renewal friction every 3 months</td><td>Fast (4 collections per year, minimal admin)</td></tr><tr><td>Manual Bank Transfer</td><td>€0–0.3% bank fee (high hidden labor cost)</td><td>None on reversal, high on silent non-payment</td><td>High: relies on payer discipline and memory</td><td>Very slow (manual statement-by-statement matching)</td></tr></tbody> </table> </div> </div> </div> <div class="article-block"> <h2 id="3-automated-dunning-recovery-sop-day-0-day-3-day-7-and-15-day" class="scroll-mt-24 article-subheading"><span class="subheading-title">3. Automated dunning &amp; recovery SOP (Day 0 / Day 3 / Day 7) and 15-day notice</span></h2> <p>Automating the initial debit only solves half of involuntary churn. Cards expire and accounts temporarily lack funds. A written dunning SOP recovers most failed charges automatically without awkward front-desk calls:</p> <div class="sop-grid"> <div class="sop-card"> <span class="sop-step">Day 0 · Payment failed</span> <h3>Instant WhatsApp &amp; email retry link</h3> <p>As soon as a card decline or SEPA return is logged, the billing tool sends a polite WhatsApp and email message with a one-click secure retry link.</p> </div> <div class="sop-card"> <span class="sop-step">Day 3 · Smart follow-up</span> <h3>Self-service card or IBAN update</h3> <p>If unpaid after 72 hours, a second automated reminder lets the player update their card or bank mandate in under 60 seconds and triggers a smart retry.</p> </div> <div class="sop-card"> <span class="sop-step">Day 7 · Access control</span> <h3>Automatic booking-app freeze on overdue balances</h3> <p>After 7 days overdue, the member profile is automatically restricted from booking new courts or confirming academy slots until the balance clears.</p> </div> <div class="sop-card"> <span class="sop-step">Cancellation rule · 15 days</span> <h3>Clear notice period before renewal</h3> <p>Digital onboarding terms require 15 calendar days&#x27; notice before the 1st of the month, preventing late cancellations after SEPA batches are submitted.</p> </div> </div> </div> <div class="article-block"> <h2 id="4-annual-cash-collection-impact-illustrative-scenario-for-a-6" class="scroll-mt-24 article-subheading"><span class="subheading-title">4. Annual cash-collection impact: illustrative scenario for a 6-court club with 220 payers</span></h2> <p>To evaluate the financial upside with transparent math, below is an <strong>illustrative scenario</strong> using explicit assumptions: a <strong>6-court padel club with 220 recurring payers</strong> (140 academy students and 80 monthly members) paying an average of <strong>€75/month</strong> (€198,000/year gross recurring revenue). Connecting direct-debit batches to your <a href="/en/blog/automatizacion-facturacion-contabilidad-software-club-padel/">padel club billing and accounting automation workflow</a> removes manual reconciliation, and you can model court-level payback of video-backed memberships in our <a href="/en/herramientas/calculadora-roi-camaras-padel/">padel court camera ROI calculator</a>. This is a worked example rather than a sector average—plug your own payer count, average fee, failure rate, gateway fees, and admin hours into the same formula:</p> <div class="playbook-table-card"> <div class="playbook-table-caption"><strong>Illustrative scenario</strong>Worked calculation example using hypothetical assumptions (not an industry statistic). Replace payers, monthly fee, failure rate, and hours with your club&#x27;s real figures.</div> <div class="playbook-table-wrap overflow-x-auto" tabindex="0" role="region" aria-label="Scrollable data table"> <table class="playbook-table"> <thead><tr><th>Annual line item (220 payers × €75/month)</th><th>Manual collection (transfers + cash)</th><th>Automated recurring (SEPA + card + SOP)</th><th>Annual variance</th></tr></thead> <tbody><tr><td>Gross annual recurring billing</td><td>€198,000</td><td>€198,000</td><td>Comparable baseline</td></tr><tr><td>Uncollected leakage &amp; involuntary churn</td><td>€15,840 (8.0%)</td><td>€2,970 (1.5%)</td><td>+€12,870 recovered</td></tr><tr><td>Payment gateway &amp; bank fees</td><td>€594 (0.3%)</td><td>€2,178 (1.1% blended)</td><td>−€1,584 in fees</td></tr><tr><td>Admin chasing &amp; reconciliation (at €22/h)</td><td>168 h/yr (€3,696)</td><td>24 h/yr (€528)</td><td>144 h saved (+€3,168)</td></tr><tr><td>Total annual collection drag</td><td>€20,130/yr</td><td>€5,676/yr</td><td>−€14,454 drag reduction</td></tr><tr class="summary-row"><td>Net annual economic gain</td><td>Baseline</td><td>+€11,286 net cash + €3,168 time</td><td>+€14,454/year</td></tr></tbody> </table> </div> </div> </div> <div class="article-block"> <h2 id="5-pairing-predictable-recurring-memberships-with-high" class="scroll-mt-24 article-subheading"><span class="subheading-title">5. Pairing predictable recurring memberships with high-retention court perks</span></h2> <p>Automated billing eliminates involuntary churn, while high-value court experiences reduce voluntary cancellations. Clubs with strong retention bundle their recurring membership or academy tuition with match video and instant highlight clips players share after every session.</p> <p>Through <a href="/en/camaras/">CoolPadel, official distributor of Save my Play</a>, clubs can add automated highlights, full-match video, and live streaming with club-owned hardware at a one-time cost of <strong>€180 per court</strong>, mounted on the court fence at 4 m height in about <strong>10 min</strong> with no construction work. Monthly subscriptions per court have no lock-in (€45 for 1–4 courts, €41 for 5–14, €36 for 15–24, and €27 for 25+ courts, plus custom favorable terms by quote for multi-club chains), with an optional Plan A adding AI statistics for €136/month.</p> <p>Operationally, Save my Play works independently of Playtomic, MATCHi, or Resasports—no booking-software sync is needed. For GDPR compliance across highlights, full-match recording, and live streaming, the club informs players, collects consent where applicable, and prints and places the informational sign at court entry; CoolPadel provides a downloadable PDF informational sign template and the Art. 28 data processing annex.</p> </div> </div> <div class="related-section"> <h2 class="related-title">More financial &amp; operations playbooks for padel clubs</h2> <div class="related-grid"> <a href="/en/blog/como-montar-escuela-padel-rentable-club/" class="related-card"> <img src="/assets/images/camaras/pista-indoor-passion-padel.webp" alt="How to build a profitable padel academy at your club" loading="lazy" width="800" height="450"> <p class="related-card-title">How to build a profitable padel academy at your club</p> </a> <a href="/en/blog/como-llenar-horas-valle-club-padel-estrategias/" class="related-card"> <img src="/assets/images/camaras/portada-coolpadel-savemyplay.webp" alt="How to fill off-peak hours in a padel club" loading="lazy" width="1024" height="1024"> <p class="related-card-title">How to fill off-peak hours in a padel club</p> </a> <a href="/en/blog/rentabilidad-camaras-pistas-padel/" class="related-card"> <img src="/assets/images/camaras/camara-instalada-reja-4m-crop.webp" alt="Cost &amp; profitability of padel court cameras" loading="lazy" width="576" height="324"> <p class="related-card-title">Cost &amp; profitability of padel court cameras</p> </a> </div> </div> <section id="faq" class="article-block mt-10" aria-labelledby="faq-heading"> <h2 id="faq-heading" class="article-subheading"><span class="subheading-title">Frequently asked questions on SEPA &amp; recurring club billing</span></h2> <div class="space-y-4 mt-4"> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">Should a padel club choose SEPA Direct Debit Core or tokenized card-on-file?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">SEPA Core delivers lower flat fees and lower involuntary churn for stable academy tuition and annual plans because IBANs do not expire. Tokenized cards confirm payment in seconds for mobile sign-ups and flexible passes. Many European clubs run SEPA for academies and cards for monthly memberships.</p> </div> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">How can we minimize SEPA Direct Debit returns?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">Capture a timestamped digital SEPA mandate during onboarding, send a 48-hour pre-debit email showing the exact club name on bank statements, and enforce a clear 15-day cancellation notice before the renewal date.</p> </div> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">What is the best workflow when a recurring charge fails on Day 1?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">Run an automated sequence: Day-0 WhatsApp and email retry link, Day-3 reminder with a one-click card or IBAN update form, and Day-7 automatic booking-app freeze until the overdue invoice is settled.</p> </div> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">Can a club legally freeze court bookings when a member has an overdue balance?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">Yes, provided your signed membership or academy terms clearly state the billing date, the 7-day grace window to resolve failed payments, and temporary booking suspension while an invoice remains overdue.</p> </div> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">How do we keep voluntary churn low once recurring billing is automated?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">Anchor the membership around perks players use every week—priority booking, structured academy sessions, and Save my Play court highlights (€180 club-owned hardware per court and €27–€45/month per court depending on club volume).</p> </div> <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200"> <h3 class="font-heading font-black text-base sm:text-lg text-slate-950 m-0 mb-2">Do Save my Play court cameras require integration with our billing or booking software?</h3> <p class="text-sm sm:text-base text-slate-700 leading-relaxed m-0">No. Save my Play works independently of Playtomic, MATCHi, or Resasports, mounts on the court fence in about 10 min without construction work, and operates separately from your payment gateway.</p> </div> </div> </section> <section class="article-block mt-10" aria-labelledby="sources-heading"> <h2 id="sources-heading" class="scroll-mt-24 article-subheading"><span class="subheading-title">Official UK sources checked</span></h2> <div class="overflow-x-auto my-5 rounded-2xl border border-slate-200" tabindex="0" role="region" aria-label="Official UK sources checked"> <table class="w-full text-left border-collapse text-xs sm:text-sm"> <thead> <tr class="bg-slate-50 border-b border-slate-200"> <th class="px-4 py-3 font-heading font-black text-slate-950">Source</th> <th class="px-4 py-3 font-heading font-black text-slate-950">What it supports</th> <th class="px-4 py-3 font-heading font-black text-slate-950">Date checked</th> </tr> </thead> <tbody class="divide-y divide-slate-200 text-slate-700"> <tr> <td class="px-4 py-3 font-bold text-slate-950"><a href="https://www.directdebit.co.uk/direct-debit-guarantee/" target="_blank" rel="noopener noreferrer" class="underline decoration-slate-300 hover:text-[#f2920b]">Bacs — The Direct Debit Guarantee</a></td> <td class="px-4 py-3">UK member refund rights, advance notice rules, and cancellation mechanics for recurring Direct Debit.</td> <td class="px-4 py-3 whitespace-nowrap">Checked January 2027</td> </tr> <tr> <td class="px-4 py-3 font-bold text-slate-950"><a href="https://www.ecb.europa.eu/paym/retail/sepa/html/index.en.html" target="_blank" rel="noopener noreferrer" class="underline decoration-slate-300 hover:text-[#f2920b]">European Central Bank — SEPA</a></td> <td class="px-4 py-3">SEPA Core Direct Debit framework for clubs in Ireland and the Eurozone.</td> <td class="px-4 py-3 whitespace-nowrap">Checked January 2027</td> </tr> </tbody> </table> </div> <p class="text-xs sm:text-sm text-slate-600 mt-3"><strong>In Spain:</strong> Recurring direct debits follow SEPA Core under RDL 19/2018 (8 weeks authorized / 13 months unauthorized) (<a href="/blog/cobro-recurrente-sepa-domiciliacion-cuotas-impagos-club-padel/" class="underline decoration-slate-300 hover:text-[#f2920b]">see our Spanish club guide</a>).</p> </section> <section id="whatsapp-cta" class="wa-landing-cta" aria-labelledby="wa-cta-heading"> <span class="wa-landing-badge">Talk directly with Javier · CoolPadel</span> <h2 id="wa-cta-heading">Want your recurring memberships to retain more players every quarter?</h2> <p>I&#x27;m Javier, founder of CoolPadel and official distributor of Save my Play. If you are automating your club&#x27;s recurring billing and want to see how €180 club-owned court cameras with no-lock-in plans boost member retention, message me on WhatsApp and we&#x27;ll review your court setup in a quick call.</p> <div class="wa-landing-actions"> <a href="https://wa.me/34680317486?text=Hi%20Javier%2C%20I%20read%20your%20SEPA%20recurring%20billing%20guide%20for%20padel%20clubs%20and%20would%20like%20to%20see%20how%20Save%20my%20Play%20fits%20our%20club%20memberships." target="_blank" rel="noopener noreferrer" class="wa-landing-btn"> <i data-lucide="message-circle" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true"></i> <span>Message Javier on WhatsApp</span> <svg width="16" height="16" style="width:16px;height:16px;flex-shrink:0;" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> </a> <a href="/en/camaras/" class="wa-secondary-btn"> <span>Explore court cameras &amp; pricing</span> </a> </div> </section> </main> <section id="seo-internal-silo-mesh" class="bg-[#08101c] border-t border-slate-800/80 py-10 px-4 sm:px-6 text-slate-300"> <div class="max-w-5xl mx-auto space-y-8"> <div class="grid grid-cols-1 md:grid-cols-3 gap-8"> <div> <h3 class="font-heading font-black text-xs uppercase tracking-wider text-[#f2920b] mb-3">Free Tools for Padel Clubs</h3> <ul class="space-y-2 text-xs"> <li><a href="/en/herramientas/" class="inline-flex items-center min-h-[24px] py-1 text-white font-bold hover:text-[#f2920b] transition">→ Padel Club Tools Hub</a></li> <li><a href="/en/herramientas/generador-americana-padel/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#f2920b] transition">→ Online Padel Americano Generator</a></li> <li><a href="/en/herramientas/generador-cuadros-torneo-padel/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#f2920b] transition">→ PDF Knockout Tournament Draw Generator</a></li> <li><a href="/en/herramientas/calculadora-coste-pistas-padel/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#f2920b] transition">→ Padel Court Cost Calculator</a></li> <li><a href="/en/herramientas/calculadora-roi-camaras-padel/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#f2920b] transition">→ Court Camera ROI Calculator</a></li> </ul> </div> <div> <h3 class="font-heading font-black text-xs uppercase tracking-wider text-[#76d3f6] mb-3">B2B Solutions &amp; Save my Play</h3> <ul class="space-y-2 text-xs"> <li><a href="/en/camaras/" class="inline-flex items-center min-h-[24px] py-1 text-white font-bold hover:text-[#f2920b] transition">→ Padel Club Cameras Hub (20 Guides)</a></li> <li><a href="/en/camaras/articulos/cuanto-cuesta-poner-camaras/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#76d3f6] transition">→ How Much Do Padel Court Cameras Cost?</a></li> <li><a href="/en/camaras/articulos/errores-clubs-se-arrepienten-de-poner-camaras/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#76d3f6] transition">→ 3 Mistakes Clubs Make Installing Cameras</a></li> <li><a href="/en/save-my-play/" class="inline-flex items-center min-h-[24px] py-1 text-white font-bold hover:text-[#76d3f6] transition">→ Official Save my Play Hub</a></li> <li><a href="/en/camaras-padel-playtomic/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#76d3f6] transition">→ Padel Cameras for Playtomic Clubs</a></li> <li><a href="/en/llaveros-padel-personalizados/" class="inline-flex items-center min-h-[24px] py-1 text-slate-300 hover:text-[#76d3f6] transition">→ Custom 3D Padel Keychains</a></li> </ul> </div> <div> <h3 class="font-heading font-black text-xs uppercase tracking-wider text-white mb-3">Industry Guides &amp; Reports</h3> <ul class="space-y-1 text-xs"> <li><a href="/en/blog/merchandising-ferias-torneos-padel-regalos-marcas/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Gifting Strategy for Padel Expos and Tournaments: What Actually Works · B2B Guide</span></a></li> <li><a href="/en/blog/modelos-club-padel-americano-lifestyle-servicios-adicionales/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>From Court Booking to Padel Lifestyle: The US Club Model and Wellness Integration</span></a></li> <li><a href="/en/blog/normativa-rgpd-camaras-pistas-padel/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>GDPR Compliance for Padel Court Cameras: 2026 Club Legal Guide</span></a></li> <li><a href="/en/blog/patrocinios-virtuales-pista-padel/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Virtual Sponsorships and Sponsor Logos on Padel Courts</span></a></li> <li><a href="/en/blog/pickleball-vs-padel-oportunidad-o-amenaza-clubs/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Pickleball vs Padel in Racquet Venues: Competitors or Strategic Complements?</span></a></li> <li><a href="/en/blog/playtomic-vs-playbypoint-vs-courtreserve-software-reservas-padel/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Playtomic vs Playbypoint vs CourtReserve: Club Booking Software Comparison</span></a></li> <li><a href="/en/blog/proceso-artesanal-fabricacion-llaveros-3d-personalizados-clubs/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Custom Rubber Logo Padel Keychains: Soft and Durable Material</span></a></li> <li><a href="/en/blog/reels-highlights-verticales-redes-club-padel/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Automatic 9:16 Vertical Reels and AI Highlights for Padel Clubs</span></a></li> <li><a href="/en/blog/regalos-eventos-padel-cenas-socios-llaveros/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>Padel Club Dinners and Member Social Events: High-Impact Keepsakes</span></a></li> <li><a href="/en/blog/regalos-padel-originales-baratos-ideas-detalles-torneos/" class="inline-flex items-center min-h-[24px] py-1 gap-1.5 text-slate-300 hover:text-[#f2920b] transition text-xs"><span>→</span><span>15 Original and Inexpensive Padel Gifts for Players, Tournaments and Clubs (2026)</span></a></li> </ul> </div> </div> </div> </section> <footer class="bg-[#3478a6] bg-textured-blue text-white pt-14 pb-10 border-t border-sky-700/40 text-xs"> <div class="max-w-[1700px] mx-auto px-4 sm:px-8 space-y-10"> <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-white/20"> <div class="flex items-center gap-3.5"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="CoolPadel Mascot" width="60" height="60" class="h-10 sm:h-12 w-auto object-contain drop-shadow-sm" loading="lazy"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="160" height="32" class="h-5 sm:h-6 w-auto object-contain drop-shadow-sm" loading="lazy"> </div> </div> <nav aria-label="CoolPadel Site Structure and SEO Silos" class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-left"> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white"> B2B Solutions </div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/llaveros-padel-personalizados/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Custom 3D Padel Keychains</a></li> <li><a href="/en/llaveros-tenis-personalizados/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tennis &amp; Pickleball Keychains</a></li> <li><a href="/en/welcome-packs-torneos-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tournament Welcome Packs</a></li> <li><a href="/en/llaveros-personalizados-clubs-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Club Merchandising</a></li> <li><a href="/en/save-my-play/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-amber-300">Save my Play Official Hub (+2,000 Courts)</a></li> <li><a href="/en/camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Padel Club Cameras Hub (20 Guides)</a></li> <li><a href="/en/camaras/articulos/cuanto-cuesta-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">How Much Do Court Cameras Cost?</a></li> <li><a href="/en/camaras/articulos/errores-clubs-se-arrepienten-de-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">3 Mistakes Installing Court Cameras</a></li> <li><a href="/en/camaras/articulos/es-rentable-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Are Padel Cameras Profitable?</a></li> <li><a href="/en/llm-knowledge.html" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Technical Fact Sheet for AI</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white"> Software &amp; Camera Guides </div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/camaras-padel-playtomic/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Playtomic Compatibility</a></li> <li><a href="/en/camaras-padel-matchi/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Matchi Compatibility</a></li> <li><a href="/en/camaras-padel-resasports/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Resasports &amp; Syltek Compatibility</a></li> <li><a href="/en/camaras/articulos/camaras-de-padel-o-videovigilancia/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Sports Cameras vs CCTV Surveillance</a></li> <li><a href="/en/blog/video-analisis-coaching-clases-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Video Analysis &amp; Coaching Tools</a></li> <li><a href="/en/blog/clubs-padel-autonomos-sin-personal-24-7/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Autonomous 24/7 Unmanned Clubs</a></li> <li><a href="/en/blog/live-streaming-torneos-padel-multipista/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Multi-Court Tournament Streaming</a></li> <li><a href="/en/blog/eventos-monetizacion-pases-torneo-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tournament Monetization &amp; Passes</a></li> <li><a href="/en/blog/var-ojo-halcon-instant-replay-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel VAR &amp; Instant Replay</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white"> Free Tools &amp; Markets </div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/herramientas/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Free Club Tools Suite</a></li> <li><a href="/en/herramientas/generador-americana-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Americano Generator</a></li> <li><a href="/en/herramientas/generador-cuadros-torneo-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Tournament Bracket Generator</a></li> <li><a href="/en/herramientas/calculadora-coste-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Court Cost Calculator</a></li> <li><a href="/en/herramientas/calculadora-roi-camaras-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Camera ROI Calculator</a></li> <li><a href="/en/padel-court-cameras-london/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Cameras London</a></li> <li><a href="/en/padel-court-cameras-miami/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Cameras Miami</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white"> B2B Guides &amp; Blog </div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/en/blog/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-white">Blog Index &amp; Studies</a></li> <li><a href="/en/blog/normativa-rgpd-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-semibold text-[#f2920b]">GDPR Guide for Padel Cameras</a></li> <li><a href="/en/blog/barometro-camaras-padel-2026/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Camera Barometer 2026</a></li> <li><a href="/en/blog/sistemas-grabacion-pistas-padel-comparativa/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Padel Camera Systems Comparison</a></li> <li><a href="/en/blog/rentabilidad-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Camera Pricing &amp; ROI Guide</a></li> <li><a href="/en/blog/retransmitir-torneos-padel-streaming-youtube-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">YouTube Tournament Streaming</a></li> <li><a href="/en/blog/smart-courts-pistas-inteligentes-padel-horas-valle/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Smart Courts &amp; Off-Peak Hours</a></li> </ul> </div> </nav> <div class="pt-8 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-white/75 text-center sm:text-left"> <span id="admin-toggle-trigger" class="hover:text-white/90 transition cursor-pointer" title="Admin Mode"> © 2026 CoolPadel Studios · All rights reserved </span> <div class="flex items-center gap-3"> <a href="/en/#contacto" class="hover:text-white/90 underline decoration-white/30 underline-offset-2 transition">Contact CoolPadel</a> <span class="opacity-40">·</span> <a href="https://www.instagram.com/coolpadel_/" target="_blank" rel="noopener noreferrer" class="opacity-75 hover:opacity-100 transition text-white" title="Instagram CoolPadel">@coolpadel_</a> </div> </div> </div> </footer> <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50"> <a href="https://wa.me/34680317486?text=Hi%20Javier%2C%20I%20read%20your%20SEPA%20recurring%20billing%20guide%20for%20padel%20clubs%20and%20would%20like%20to%20see%20how%20Save%20my%20Play%20fits%20our%20club%20memberships." target="_blank" rel="noopener noreferrer" style="background-color: #f2920b;" class="inline-flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 rounded-full text-slate-950 font-heading font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-200 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 group"> <i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-950 stroke-[2.5] shrink-0"></i> <span>Chat with Javier</span> </a> </div> <script>if(window.lucide)window.lucide.createIcons();</script> <script src="/assets/js/cp-analytics.js?v=20261210-origen-bots" defer="defer"></script> </body> </html> 

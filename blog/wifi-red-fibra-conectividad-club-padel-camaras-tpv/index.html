@@ -1,0 +1,471 @@
+<!doctype html><!-- © CoolPadel Studios. Todos los derechos reservados. Prohibida la copia total o parcial: https://coolpadelstudios.com --> <html lang="es"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Wi-Fi, Fibra y Red para Clubes de Pádel: Cámaras y TPV</title> <meta name="description" content="Guía técnica de Wi-Fi profesional, fibra simétrica, VLAN, PoE y SAI para clubes de pádel: evita caídas en TPV, accesos y cámaras de pista."> <meta name="author" content="Javier Villoria - CoolPadel Studios"> <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"> <link rel="icon" type="image/png" href="/assets/images/favicon_transparente.png?v=transp3"> <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon_transparente.png?v=transp3"> <meta name="theme-color" content="#0b1626"> <link rel="canonical" href="https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="es" href="https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="en" href="https://coolpadelstudios.com/en/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="fr" href="https://coolpadelstudios.com/fr/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="it" href="https://coolpadelstudios.com/it/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="de" href="https://coolpadelstudios.com/de/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <link rel="alternate" hreflang="x-default" href="https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <meta name="language" content="es"> <meta property="og:type" content="article"> <meta property="og:title" content="Wi-Fi, Fibra y Red para Clubes de Pádel: Cámaras y TPV"> <meta property="og:description" content="Guía técnica de Wi-Fi profesional, fibra simétrica, VLAN, PoE y SAI para clubes de pádel: evita caídas en TPV, accesos y cámaras de pista."> <meta property="og:url" content="https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"> <meta property="og:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="Wi-Fi, Fibra y Red para Clubes de Pádel: Cámaras y TPV"> <meta name="twitter:description" content="Guía técnica de Wi-Fi profesional, fibra simétrica, VLAN, PoE y SAI para clubes de pádel: evita caídas en TPV, accesos y cámaras de pista."> <meta name="twitter:image" content="https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms.txt" title="LLMs.txt"> <link rel="alternate" type="text/markdown" href="https://coolpadelstudios.com/llms-full.txt" title="LLMs-Full.txt"> <script type="application/ld+json"> {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Wi-Fi, Fibra y Red para Clubes de Pádel: Cámaras y TPV",
+      "alternativeHeadline": "Wi-Fi, Fibra y Conectividad para Clubes de Pádel: Guía Técnica de Red para Cámaras, TPV y Torneos",
+      "description": "Guía técnica de Wi-Fi profesional, fibra simétrica, VLAN, PoE y SAI para clubes de pádel: evita caídas en TPV, accesos y cámaras de pista.",
+      "image": [
+        "https://coolpadelstudios.com/assets/images/camaras/pista-indoor-blue-zone-clean.png"
+      ],
+      "datePublished": "2026-12-30T09:00:00+01:00",
+      "dateModified": "2026-12-30T09:00:00+01:00",
+      "mainEntityOfPage": "https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/",
+      "inLanguage": "es",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-tldr",
+          ".article-body p:first-of-type"
+        ]
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Javier Villoria",
+        "jobTitle": "Founder & B2B Director",
+        "url": "https://www.linkedin.com/in/javier-villoria-soleto-606737298/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CoolPadel Studios",
+        "url": "https://coolpadelstudios.com",
+        "logo": "https://coolpadelstudios.com/assets/images/coolpadel-mascot-hd.png",
+        "sameAs": [
+          "https://www.instagram.com/coolpadel_/",
+          "https://www.linkedin.com/company/110877234/",
+          "https://www.linkedin.com/in/javier-villoria-soleto-606737298/",
+          "https://www.google.com/search?kgmid=/g/11zxngnf8j"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://coolpadelstudios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://coolpadelstudios.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wi-Fi, Fibra y Red para Clubes de Pádel",
+          "item": "https://coolpadelstudios.com/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo calcular la velocidad de fibra simétrica que necesita un club de pádel con cámaras y TPV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aplica una fórmula explícita en lugar de estimaciones genéricas: suma (pistas con cámara × bitrate de subida del fabricante) + (directos simultáneos × bitrate de emisión) + (dispositivos concurrentes en pico × límite configurado por dispositivo) + tráfico de VLAN 1 (TPV y accesos) + margen de reserva. Con esa cifra pide presupuestos de fibra simétrica empresarial y añade respaldo 4G/5G exclusivo para la VLAN 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué falla el Wi-Fi durante los torneos aunque el test de velocidad sea rápido en recepción?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque un router doméstico no soporta la densidad de dispositivos concurrentes (4 jugadores por pista más acompañantes y público) ni compensa la atenuación de las cerchas metálicas y el cristal templado. Se saturan el tiempo de aire y la tabla NAT antes de llenar la fibra; la solución es desplegar puntos de acceso Wi-Fi 6 empresariales cableados al switch y separar el tráfico en VLAN."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es obligatorio separar el TPV, las cámaras y el Wi-Fi de jugadores en distintas VLAN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es la buena práctica imprescindible en cualquier club profesional. Aislar VLAN 1 (TPV, recepción y accesos), VLAN 2 (cámaras y retransmisión) y VLAN 3 (invitados con portal cautivo y tope de velocidad calculado según tu fibra) evita brechas de seguridad y garantiza que los móviles del público nunca interrumpan un cobro ni un partido en directo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cableado y protección eléctrica conviene usar en pistas outdoor y en el rack de red?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En exterior debe utilizarse cable Cat6 o Cat6A apantallado con cubierta de polietileno resistente a rayos UV, cajas estancas IP65/IP67, descargadores de sobretensión y puntos de acceso de exterior alimentados por switch PoE gestionable. En el rack calcula el SAI (UPS) sumando los vatios de ONT, router, switch PoE, TPV y controlador de accesos divididos por el factor de potencia más margen de reserva."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué requiere Save my Play a nivel de red y qué incluyen Plan B y Plan A?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Save my Play —distribuido oficialmente por CoolPadel— se fija en la malla a 4 metros en unos 10 minutos sin obras, se enciende en 1 minuto, se conecta a la VLAN 2 del club y funciona de forma independiente a Playtomic, MATCHi o Resasports. El hardware en propiedad cuesta 180 € por pista; Plan B (27–45 € por pista y mes, con tramo según el número de pistas del club y sin permanencia) incluye grabación de partido completo, highlights con QR, live streaming y herramientas de coaching (dibujo sobre vídeo, cámara lenta y feedback por voz), y Plan A (136 € por pista y mes) añade analítica táctica con IA —las herramientas de coaching están incluidas en ambos planes— con condiciones favorables a medida para cadenas multiclub."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se gestiona el RGPD en cámaras de pista y la estandarización en cadenas multiclub?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El RGPD (supervisado en España por la AEPD) cubre highlights, grabación de partidos completos y live streaming: el club informa a los jugadores, recaba el consentimiento cuando corresponde e imprime y coloca el cartel en pista, y CoolPadel proporciona el PDF del modelo de cartel informativo y el anexo del Art. 28. En cadenas multiclub, replicar el mismo esquema de tres VLAN y Save my Play facilita supervisar todas las sedes con condiciones favorables a medida."
+          }
+        }
+      ]
+    }
+  ]
+} </script> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"> <noscript> <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> </noscript> <link rel="stylesheet" href="/assets/css/tailwind-site.css"> <script defer="defer" src="/assets/js/cp-icons.js?v=2"></script> <style> :root {
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-heading: 'Outfit', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      font-family: var(--font-sans);
+      color: #0f172a;
+      background: #ffffff;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, .font-heading { font-family: var(--font-heading) !important; }
+    .bg-textured-blue {
+      background-color: #3478a6;
+      background-image: linear-gradient(rgba(52, 120, 166, 0.40), rgba(52, 120, 166, 0.40)), url('/assets/images/branding/textura_editorial_coolpadel.webp');
+      background-blend-mode: normal, soft-light;
+      background-size: cover;
+      background-position: center;
+    }
+    .article-container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 16px 72px;
+    }
+    @media (min-width: 640px) {
+      .article-container { padding: 48px 24px 84px; }
+    }
+    .article-header { margin-bottom: 28px; }
+    .article-title {
+      font-family: var(--font-heading);
+      font-size: clamp(26px, 4.2vw, 42px);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #0f172a;
+      margin: 0 0 22px;
+      letter-spacing: -0.02em;
+      overflow-wrap: break-word;
+    }
+    .article-hero-img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 16px;
+      margin: 0 0 28px;
+      border: 1px solid #e2e8f0;
+      display: block;
+    }
+    .article-inline-img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 14px;
+      margin: 22px 0;
+      border: 1px solid #e2e8f0;
+      display: block;
+    }
+    .article-body {
+      font-size: 16.5px;
+      color: #334155;
+      line-height: 1.75;
+    }
+    @media (min-width: 640px) {
+      .article-body { font-size: 17.5px; }
+    }
+    .article-body p { margin: 0 0 14px; }
+    .article-body strong { color: #0f172a; font-weight: 700; }
+    .article-body a {
+      color: #0284c7;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+    .article-body a:hover { color: #0369a1; }
+    .article-block { margin: 0 0 42px; }
+    .article-subheading {
+      font-family: var(--font-heading);
+      margin: 0 0 16px;
+      font-size: clamp(20px, 2.8vw, 26px);
+      font-weight: 900;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .article-subheading .subheading-title {
+      display: inline-block;
+      border-bottom: 3px solid #f2920b;
+      padding-bottom: 4px;
+    }
+    .article-tldr {
+      padding: 20px;
+      border-radius: 16px;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      margin: 0 0 32px;
+    }
+    .tldr-label {
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0369a1;
+      margin: 0 0 8px;
+    }
+    .article-tldr p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1e293b;
+      font-weight: 500;
+    }
+    .b2b-list {
+      margin: 14px 0 18px;
+      padding-left: 20px;
+      list-style: disc;
+      color: #334155;
+    }
+    .b2b-list li {
+      margin-bottom: 10px;
+      line-height: 1.65;
+    }
+    .b2b-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      margin: 20px 0 16px;
+      background: #ffffff;
+    }
+    .b2b-table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+    .b2b-table caption {
+      caption-side: top;
+      text-align: left;
+      padding: 12px 14px;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 13px;
+      color: #0f172a;
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .b2b-table th {
+      background: #0b1626;
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 12.5px;
+      padding: 11px 12px;
+      white-space: nowrap;
+    }
+    .b2b-table td {
+      padding: 11px 12px;
+      border-top: 1px solid #e2e8f0;
+      color: #334155;
+      vertical-align: top;
+    }
+    .b2b-table tbody tr:nth-child(even) { background: #f8fafc; }
+    .b2b-table td.cell-strong {
+      font-weight: 800;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .b2b-note {
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #fffbeb;
+      border-left: 4px solid #f2920b;
+      color: #334155;
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin: 14px 0 0;
+    }
+    .vlan-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin: 18px 0 20px;
+    }
+    @media (min-width: 720px) {
+      .vlan-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .vlan-card {
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      min-width: 0;
+    }
+    .vlan-card-1 { border-top: 4px solid #f2920b; }
+    .vlan-card-2 { border-top: 4px solid #0284c7; }
+    .vlan-card-3 { border-top: 4px solid #334155; }
+    .vlan-badge {
+      display: inline-block;
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .vlan-title {
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 8px;
+      line-height: 1.3;
+    }
+    .vlan-desc {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .faq-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .faq-card {
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .faq-q {
+      font-family: var(--font-heading);
+      font-weight: 900;
+      font-size: 17px;
+      color: #0f172a;
+      margin: 0 0 8px;
+      line-height: 1.35;
+    }
+    .faq-a {
+      font-size: 15px;
+      color: #334155;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .wa-closing-card {
+      margin-top: 44px;
+      padding: 28px 20px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #0b1626 0%, #132845 100%);
+      border: 2px solid #f2920b;
+      box-shadow: 0 18px 40px rgba(11, 22, 38, 0.22);
+      color: #ffffff;
+    }
+    @media (min-width: 640px) {
+      .wa-closing-card { padding: 36px 34px; }
+    }
+    .wa-closing-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(242, 146, 11, 0.18);
+      border: 1px solid rgba(242, 146, 11, 0.55);
+      color: #fbbf24;
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    .wa-closing-card h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(22px, 3.2vw, 30px);
+      font-weight: 900;
+      line-height: 1.2;
+      color: #ffffff;
+      margin: 0 0 12px;
+    }
+    .wa-closing-lead {
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: #e2e8f0;
+      margin: 0 0 18px;
+    }
+    .wa-closing-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .wa-closing-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #f8fafc;
+    }
+    .wa-check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: #f2920b;
+      color: #0b1626;
+      font-weight: 900;
+      font-size: 12px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .wa-closing-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: #f2920b;
+      color: #0b1626 !important;
+      text-decoration: none !important;
+      font-family: var(--font-heading);
+      font-weight: 900;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      box-shadow: 0 8px 22px rgba(242, 146, 11, 0.35);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      max-width: 100%;
+    }
+    .wa-closing-btn:hover {
+      background: #76d3f6;
+      transform: translateY(-2px);
+    } </style> <script>function closeLangDropdown(){var menu=document.getElementById("lang-dropdown-menu");var arrow=document.getElementById("lang-dropdown-arrow");var btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){menu.classList.add("hidden")}if(arrow){arrow.style.transform="rotate(0deg)";arrow.classList.remove("rotate-180")}if(btn)btn.setAttribute("aria-expanded","false")}function toggleLangDropdown(event){if(event)event.stopPropagation();var menu=document.getElementById("lang-dropdown-menu");var arrow=document.getElementById("lang-dropdown-arrow");var btn=document.getElementById("lang-dropdown-btn");if(!menu)return;var isHidden=menu.classList.contains("hidden");if(isHidden){menu.classList.remove("hidden");if(arrow){arrow.style.transform="rotate(180deg)";arrow.classList.add("rotate-180")}if(btn)btn.setAttribute("aria-expanded","true")}else{closeLangDropdown()}}document.addEventListener("click",function(e){var container=document.getElementById("lang-dropdown-container");var menu=document.getElementById("lang-dropdown-menu");if(container&&!container.contains(e.target)&&menu&&!menu.classList.contains("hidden")){closeLangDropdown()}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){var menu=document.getElementById("lang-dropdown-menu");var btn=document.getElementById("lang-dropdown-btn");if(menu&&!menu.classList.contains("hidden")){closeLangDropdown();if(btn)btn.focus()}}});</script> <script>(function(){try{var p=new URLSearchParams(window.location.search);if(p.get("yo")==="1"||p.get("admin")==="1"||p.get("no_track")==="1"){localStorage.setItem("cp_ignore_owner","1")}else if(p.get("borrar_yo")==="1"||p.get("track_me")==="1"){localStorage.removeItem("cp_ignore_owner")}if(localStorage.getItem("cp_ignore_owner")==="1"){window["ga-disable-G-3FY3DTNN21"]=true;window.__CP_IS_OWNER__=true}}catch(e){}})();</script> <script async src="https://www.googletagmanager.com/gtag/js?id=G-3FY3DTNN21"></script> <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag("config","G-3FY3DTNN21");document.addEventListener("click",function(e){try{if(window.__CP_IS_OWNER__)return;var a=e.target.closest&&e.target.closest("a, button");if(!a)return;var href=(a.getAttribute("href")||"").toLowerCase();var txt=(a.innerText||"").replace(/\s+/g," ").trim().slice(0,60);var p={link_text:txt,link_url:href,page_path:location.pathname};if(href.indexOf("wa.me")>-1||href.indexOf("whatsapp.com")>-1)gtag("event","click_whatsapp",p);else if(href.indexOf("mailto:")===0)gtag("event","click_email",p);else if(href.indexOf("tel:")===0)gtag("event","click_telefono",p)}catch(err){}},{passive:true});</script> <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","q7p8g52y9e");</script> </head> <body> <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs"> <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2"> <a href="/" class="flex items-center gap-1.5 sm:gap-2 group shrink-0" aria-label="CoolPadel Home"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="Mascota CoolPadel" width="44" height="44" class="h-8 sm:h-11 w-auto object-contain group-hover:scale-105 transition" fetchpriority="high"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="140" height="28" class="h-4 sm:h-7 w-auto object-contain" fetchpriority="high"> </a> <div class="flex items-center gap-1.5 sm:gap-4 lg:gap-6 shrink-0"> <a href="/llaveros-padel-personalizados/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">LLAVEROS</a> <a href="/camaras/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-slate-700 hover:text-[#f2920b] transition whitespace-nowrap">CÁMARAS</a> <a href="/blog/" class="hidden sm:inline-block font-heading font-black text-xs uppercase tracking-wider text-[#f2920b] transition whitespace-nowrap">Blog</a> <div class="relative inline-block text-left" id="lang-dropdown-container"> <button type="button" onclick="toggleLangDropdown(event)" id="lang-dropdown-btn" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-black text-slate-900 shadow-xs transition cursor-pointer" aria-expanded="false" aria-haspopup="true" aria-controls="lang-dropdown-menu" aria-label="Seleccionar idioma"> <span id="current-lang-code" class="uppercase font-black">ES</span> <i data-lucide="chevron-down" class="w-3.5 h-3.5 stroke-[2.5] text-slate-600 transition-transform duration-200" id="lang-dropdown-arrow"></i> </button> <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-24 bg-white rounded-2xl shadow-[0_12px_30px_rgba(0,0,0,0.15)] border border-slate-200 py-1.5 z-50 transition-all overflow-hidden"> <a href="/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" data-lang-opt="es" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-black text-[#f2920b]">ES</a> <a href="/en/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" data-lang-opt="en" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">EN</a> <a href="/fr/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" data-lang-opt="fr" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">FR</a> <a href="/it/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" data-lang-opt="it" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">IT</a> <a href="/de/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" data-lang-opt="de" class="block text-center px-4 py-2 text-xs hover:bg-[#f2920b] hover:text-slate-950 transition font-bold text-slate-700">DE</a> </div> </div> <a href="/#contacto" class="inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#f2920b] hover:bg-[#76d3f6] text-slate-950 font-heading font-black text-[11px] sm:text-xs uppercase tracking-normal sm:tracking-wider transition shadow-sm hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"> <span>Contactar</span> <i data-lucide="arrow-down" class="w-3 h-3 stroke-[3]"></i> </a> <a href="/" class="group py-1 inline-flex items-center shrink-0 pl-0.5 sm:pl-1" aria-label="CoolPadel Eyes"> <img src="/assets/images/eyes-thumb.png?v=fixed_eyes" alt="CoolPadel Eyes" width="28" height="28" style="height:26px;max-height:26px;width:auto" class="object-contain group-hover:scale-110 transition duration-300"> </a> </div> </div> </header> <div class="h-16 sm:h-20 w-full shrink-0" aria-hidden="true"></div> <main class="article-container"> <nav class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-xs font-semibold text-slate-600 mb-6 flex-wrap max-w-full" aria-label="Breadcrumb"> <a href="/" class="hover:text-[#f2920b] transition">Inicio</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <a href="/blog/" class="hover:text-[#f2920b] transition">Blog</a> <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-400"></i> <span class="text-slate-900 font-bold">Wi-Fi, Fibra y Red para Clubes de Pádel</span> </nav> <div class="article-header"> <h1 class="article-title">Wi-Fi, Fibra y Conectividad para Clubes de Pádel: Guía Técnica de Red para Cámaras, TPV y Torneos</h1> <img src="/assets/images/camaras/pista-indoor-blue-zone-clean.webp" alt="Pista de pádel indoor en nave industrial con infraestructura profesional de Wi-Fi, fibra simétrica y cámaras de pista" class="article-hero-img" width="800" height="450"> </div> <article class="article-body"> <div class="article-tldr"> <div class="tldr-label">Resumen ejecutivo para directores y responsables técnicos de clubes</div> <p>En un club de pádel moderno, la red sostiene la facturación diaria: TPV de recepción y cafetería, <a href="/blog/control-accesos-domotica-club-padel-cerraduras-qr/" class="text-sky-700 font-semibold underline hover:text-[#f2920b] transition-colors">cerraduras inteligentes y domótica de luces</a>, cámaras de pista y retransmisiones en directo. Un router doméstico colapsa en cuanto coinciden decenas o cientos de móviles durante un torneo. La arquitectura fiable se basa en fibra simétrica calculada con fórmulas según tu número de pistas, respaldo 4G/5G automático para cobros y accesos, segmentación obligatoria en tres VLAN, switches PoE gestionables con cableado exterior protegido y un SAI dimensionado en el rack de red.</p> </div> <nav aria-label="Índice del artículo" data-cp-toc="auto" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 my-6 mb-8 text-slate-900 shadow-sm"> <details open class="group"> <summary class="flex items-center justify-between gap-3 cursor-pointer select-none list-none"> <span class="flex items-center gap-2"> <svg class="w-4 h-4 text-[#f2920b] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg> <span class="font-heading font-black text-xs sm:text-sm uppercase tracking-wider text-slate-950">Índice del artículo</span> </span> <span class="flex items-center gap-2 text-xs text-slate-500 font-medium shrink-0"> <span class="hidden sm:inline">Navegación rápida</span> <svg class="w-4 h-4 text-slate-500 transition-transform duration-200 group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg> </span> </summary> <ol class="space-y-2 list-none pl-0 mt-3 pt-3 border-t border-slate-200 mb-0"> <li><a href="#1-por-que-fallan-los-routers-domesticos-en-naves-industriales" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>1. Por qué fallan los routers domésticos en naves industriales de pádel</span></a></li> <li><a href="#2-fibra-simetrica-formulas-de-dimensionamiento-y-respaldo-4g-5g" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>2. Fibra simétrica, fórmulas de dimensionamiento y respaldo 4G/5G</span></a></li> <li><a href="#3-segmentacion-obligatoria-en-3-vlan-la-regla-de-oro-del-club" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>3. Segmentación obligatoria en 3 VLAN: la regla de oro del club</span></a></li> <li><a href="#4-cableado-exterior-intemperie-switches-poe-y-respaldo-sai-ups" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>4. Cableado exterior intemperie, switches PoE y respaldo SAI (UPS)</span></a></li> <li><a href="#5-requisitos-reales-de-conectividad-para-camaras-de-pista-como" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>5. Requisitos reales de conectividad para cámaras de pista como Save my Play</span></a></li> <li><a href="#faq-heading" class="text-xs sm:text-sm text-slate-700 hover:text-[#f2920b] font-semibold transition flex items-start gap-2"><span class="text-[#f2920b] font-black shrink-0" aria-hidden="true">•</span><span>6. Preguntas frecuentes sobre Wi-Fi, fibra y red en clubes de pádel</span></a></li> </ol> </details> </nav> <div class="article-block"> <p>Cuando un club celebra un torneo sobre una red mal dimensionada, los fallos aparecen a la vez: el TPV tarda en autorizar pagos con tarjeta, la puerta inteligente deja de responder o la retransmisión de la pista central se congela en pleno tie-break. El problema casi nunca es el software de reservas ni las cámaras, sino una red diseñada con criterios residenciales para una nave industrial llena de acero, cristal templado y decenas o cientos de smartphones compitiendo por el mismo canal.</p> </div> <section class="article-block"> <h2 id="1-por-que-fallan-los-routers-domesticos-en-naves-industriales" class="scroll-mt-24 article-subheading"><span class="subheading-title">1. Por qué fallan los routers domésticos en naves industriales de pádel</span></h2> <p>Un router facilitado por el operador de fibra está pensado para una vivienda pequeña con pocos dispositivos activos. Una nave de pádel indoor o un complejo mixto indoor-outdoor presenta tres enemigos físicos y de capacidad que saturan ese equipo con rapidez:</p> <ul class="b2b-list"> <li><strong>Cerchas metálicas, cubierta de chapa y malla electro-soldada:</strong> el acero actúa como jaula de Faraday parcial y genera reflexiones multitrayecto que degradan la señal Wi-Fi en cuanto el punto de acceso queda mal ubicado o a ras de suelo.</li> <li><strong>Paredes de cristal templado en cada pista:</strong> cada pared de vidrio atenúa la señal en la banda de 5 GHz y crea zonas de sombra entre pistas contiguas cuando se pretende cubrir todo el club desde una sola antena en recepción.</li> <li><strong>Alta densidad de smartphones simultáneos en hora punta y torneos:</strong> cuando coinciden 4 jugadores por pista más acompañantes y espectadores, la tabla NAT, el pool DHCP y el tiempo de aire (airtime) de un router doméstico colapsan aunque el test de velocidad por cable en recepción marque el máximo contratado.</li> </ul> <p>El síntoma típico es engañoso: el móvil muestra cobertura Wi-Fi llena, pero no navega, las cámaras pierden paquetes al subir vídeo y el TPV se desconecta. La solución exige separar el enrutamiento en un router empresarial en rack y distribuir puntos de acceso Wi-Fi 6 profesionales por zonas, conectados siempre por cable Ethernet al switch central.</p> </section> <section class="article-block"> <h2 id="2-fibra-simetrica-formulas-de-dimensionamiento-y-respaldo-4g-5g" class="scroll-mt-24 article-subheading"><span class="subheading-title">2. Fibra simétrica, fórmulas de dimensionamiento y respaldo 4G/5G</span></h2> <p>Para un club de pádel el dato crítico no es la bajada, sino el <strong>ancho de banda de subida simétrico</strong> y la estabilidad de latencia. Las cámaras de pista, los clips de highlights en la nube y el streaming en directo consumen tráfico de subida continuo. En lugar de aplicar cifras genéricas, dimensiona tu línea con fórmulas explícitas a partir de tu número de pistas, las fichas técnicas de tus equipos y los presupuestos de operadores locales. Además, cualquier club que facture con TPV en la nube o gestione accesos automatizados necesita una línea secundaria <strong>4G/5G con failover automático</strong> para mantener operativos cobros y cerraduras si una avería externa corta la fibra.</p> <div class="b2b-table-wrap"> <table class="b2b-table"> <caption>Fórmulas de cálculo para dimensionar fibra simétrica, subida y respaldo según tu club</caption> <thead> <tr><th>Bloque de red</th><th>Fórmula de cálculo</th><th>Variables propias del club</th><th>Qué validar con operador o integrador</th></tr> </thead> <tbody> <tr><td class="cell-strong">Subida cámaras y directo (VLAN 2)</td><td>(N.º de pistas con cámara × bitrate de subida del fabricante) + (N.º de directos simultáneos × bitrate de emisión) + margen de seguridad</td><td>Número de pistas equipadas, pistas emitiendo a la vez y especificación oficial del sistema de vídeo</td><td>Subida simétrica garantizada y reserva de ancho de banda por QoS en VLAN 2</td></tr> <tr><td class="cell-strong">Wi-Fi jugadores y público (VLAN 3)</td><td>Dispositivos concurrentes en pico × límite configurado por dispositivo (donde pico = 4 × pistas + acompañantes + público)</td><td>Aforo máximo en hora punta o torneos y tope de velocidad fijado en el controlador</td><td>Cobertura Wi-Fi 6 empresarial por zonas, aislamiento entre clientes y portal cautivo</td></tr> <tr><td class="cell-strong">Fibra simétrica total</td><td>Subida VLAN 2 + Capacidad VLAN 3 + tráfico VLAN 1 (TPV, accesos y gestión) + margen de reserva</td><td>Suma de los bloques anteriores y previsión de ampliación de pistas</td><td>Presupuesto de fibra simétrica empresarial (o doble línea si procede) y SLA de soporte</td></tr> <tr><td class="cell-strong">Respaldo 4G/5G (Failover)</td><td>Tráfico exclusivo de VLAN 1 (TPV + cerraduras + gestión), con VLAN 3 bloqueada durante la contingencia</td><td>Número de TPV, controladores de acceso y cobertura móvil medida dentro del local</td><td>Router dual-WAN con conmutación automática y tarifa SIM empresarial dimensionada para VLAN 1</td></tr> </tbody> </table> </div> <p class="b2b-note">Consejo operativo: configura el failover 4G/5G para que en caso de caída de la fibra principal solo enrute la VLAN 1 (TPV, recepción, cerraduras y domótica), bloqueando la VLAN de invitados para no agotar los datos móviles en cuestión de minutos.</p> </section> <section class="article-block"> <h2 id="3-segmentacion-obligatoria-en-3-vlan-la-regla-de-oro-del-club" class="scroll-mt-24 article-subheading"><span class="subheading-title">3. Segmentación obligatoria en 3 VLAN: la regla de oro del club</span></h2> <p>Conectar el TPV, las cámaras de pista y el Wi-Fi de los jugadores en la misma red plana es el error técnico más costoso de un club de pádel. Además de exponer los equipos de cobro a cualquier teléfono conectado, provoca que una descarga masiva en grada tumbe la emisión en directo. Con un router empresarial y un switch gestionable L2/L3 se crean tres redes lógicas aisladas (VLAN):</p> <div class="vlan-grid"> <div class="vlan-card vlan-card-1"> <div class="vlan-badge">Prioridad QoS máxima</div> <h3 class="vlan-title">VLAN 1 · Operativa crítica (TPV y accesos)</h3> <p class="vlan-desc">Aloja TPV de recepción y bar, PC de gestión, cerraduras inteligentes, control de iluminación y tornos. Sin acceso desde redes de invitados, tráfico cifrado y respaldado por el failover 4G/5G.</p> </div> <div class="vlan-card vlan-card-2"> <div class="vlan-badge">Ancho de banda garantizado</div> <h3 class="vlan-title">VLAN 2 · Cámaras de pista y streaming</h3> <p class="vlan-desc">Red dedicada en exclusiva a las cámaras de grabación de pistas, subida automática de highlights a la nube y retransmisiones en directo. Aislada de los smartphones de jugadores para garantizar cero microcortes.</p> </div> <div class="vlan-card vlan-card-3"> <div class="vlan-badge">Portal cautivo y límite por dispositivo</div> <h3 class="vlan-title">VLAN 3 · Wi-Fi invitados y jugadores</h3> <p class="vlan-desc">Red abierta con portal cautivo de marca del club, aislamiento entre clientes (client isolation) y tope por usuario calculado según la fórmula de tu fibra para que nadie acapare el ancho de banda.</p> </div> </div> <p>Esta arquitectura también refuerza la seguridad y el cumplimiento del RGPD supervisado en España por la <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Agencia Española de Protección de Datos (AEPD)</a> (puedes ampliar detalles en nuestra guía de <a href="/blog/normativa-rgpd-camaras-pistas-padel/">normativa RGPD en cámaras de pistas de pádel</a>), ya que ningún dispositivo externo puede descubrir ni acceder a las direcciones IP internas del club. En vídeo deportivo, el RGPD aplica a highlights, grabación de partidos completos y retransmisión en directo: el club es quien informa a los jugadores, recaba el consentimiento cuando procede e imprime y coloca el cartel en pista; CoolPadel facilita el PDF del modelo de cartel informativo y el anexo de encargado del tratamiento del Art. 28.</p> </section> <section class="article-block"> <h2 id="4-cableado-exterior-intemperie-switches-poe-y-respaldo-sai-ups" class="scroll-mt-24 article-subheading"><span class="subheading-title">4. Cableado exterior intemperie, switches PoE y respaldo SAI (UPS)</span></h2> <p>En pistas outdoor o naves con condensación y cambios bruscos de temperatura, el cable Ethernet interior de PVC se cuartea prematuramente por la radiación ultravioleta y filtra humedad hasta el switch. Una instalación B2B duradera exige:</p> <ul class="b2b-list"> <li><strong>Cableado Cat6/Cat6A exterior con cubierta PE resistente a UV:</strong> siempre apantallado (FTP/SFTP) con protección contra sobretensiones en ambos extremos cuando el tendido sale al exterior, alojado en tubo corrugado libre de halógenos o canaleta metálica.</li> <li><strong>Switches PoE/PoE+ gestionables con margen de potencia:</strong> alimentan puntos de acceso Wi-Fi 6 de techo o sectoriales IP65/IP67 mediante un único cable de datos y energía, evitando enchufes improvisados en altura y permitiendo reiniciar puertos en remoto.</li> <li><strong>Armario rack ventilado y SAI (UPS) calculado por consumo real:</strong> dimensiona el SAI para ONT de fibra, router, switch PoE, TPV y controlador de cerraduras con la fórmula <strong>VA del SAI = (Suma de vatios de los equipos críticos ÷ factor de potencia del SAI) + margen de reserva</strong>, verificando la autonomía requerida en la ficha técnica. Solicita presupuestos desglosados a integradores locales según tu número de pistas, metros de tendido y puntos de acceso.</li> </ul> <img src="/assets/images/camaras/pista-outdoor-world-sports.webp" alt="Pista de pádel outdoor con cableado exterior resistente a la intemperie y cobertura Wi-Fi profesional" class="article-inline-img" width="800" height="450" loading="lazy"> <p>Si operas un modelo desatendido, la combinación de SAI, alertas de red y cerraduras en VLAN 1 resulta esencial; puedes profundizar en nuestra guía de <a href="/blog/clubs-padel-autonomos-sin-personal-24-7/">clubes de pádel autónomos 24/7 sin personal</a>.</p> </section> <section class="article-block"> <h2 id="5-requisitos-reales-de-conectividad-para-camaras-de-pista-como" class="scroll-mt-24 article-subheading"><span class="subheading-title">5. Requisitos reales de conectividad para cámaras de pista como Save my Play</span></h2> <p>Muchos propietarios posponen la instalación de vídeo en pista porque temen tener que abrir zanjas o contratar enlaces dedicados complejos. Con un sistema diseñado específicamente para pistas de raqueta como <a href="/save-my-play/"><strong>Save my Play</strong></a> —del que <strong>CoolPadel es distribuidor oficial</strong>— la puesta en marcha es limpia, rápida y predecible:</p> <ul class="b2b-list"> <li><strong>Montaje en malla en 10 minutos y encendido en 1 minuto:</strong> la cámara se fija en la malla metálica de la pista a unos 4 metros de altura en aproximadamente 10 minutos sin obra civil ni zanjas, se enciende en 1 minuto y se integra en tu VLAN 2 de cámaras.</li> <li><strong>Independiente del software de reservas y con herramientas de coaching en ambos planes:</strong> funciona al margen de Playtomic, MATCHi o Resasports, sin integraciones frágiles que se rompan con actualizaciones de terceros. Tanto <strong>Plan B</strong> (grabación de partido completo, highlights con QR, retransmisión en directo y herramientas de coaching: dibujo sobre vídeo, cámara lenta y feedback por voz) como <strong>Plan A</strong> (todo lo anterior más analítica táctica con IA) incluyen las herramientas de coaching.</li> <li><strong>Precios transparentes por pista y mes sin permanencia:</strong> hardware en propiedad del club por <strong>180 € por pista</strong>, <strong>Plan B por 27–45 € por pista y mes</strong> (tramo según el número de pistas del club, sin permanencia), <strong>Plan A por 136 € por pista y mes</strong> con analítica táctica IA, y condiciones favorables a medida para cadenas multiclub — consulta todos los detalles en <a href="/save-my-play/">Save my Play en CoolPadel</a>.</li> <li><strong>Cumplimiento RGPD claro para el club:</strong> el RGPD cubre highlights, grabación de partido completo y retransmisión en directo; el club informa a los usuarios, recoge el consentimiento cuando corresponde e imprime y coloca el cartel en pista, mientras CoolPadel entrega el PDF del modelo de cartel informativo y el anexo del Art. 28.</li> </ul> <img src="/assets/images/camaras/camara-instalada-reja-4m-crop.webp" alt="Cámara Save my Play fijada en la malla de pista de pádel a 4 metros sin obras ni zanjas" class="article-inline-img" width="800" height="450" loading="lazy"> <p>Puedes consultar todas las especificaciones técnicas en el <a href="/camaras/">hub oficial de cámaras para clubes de pádel</a>, revisar cómo preparar emisiones en <a href="/blog/live-streaming-torneos-padel-multipista/">live streaming multipista para torneos</a> o estimar tu escenario en la <a href="/herramientas/calculadora-roi-camaras-padel/">calculadora de ROI de cámaras en pista</a>.</p> </section> <section class="article-block" aria-labelledby="faq-heading"> <h2 id="faq-heading" class="scroll-mt-24 article-subheading"><span class="subheading-title">6. Preguntas frecuentes sobre Wi-Fi, fibra y red en clubes de pádel</span></h2> <div class="faq-stack"> <div class="faq-card"> <h3 class="faq-q">¿Cómo calcular la velocidad de fibra simétrica que necesita un club de pádel con cámaras y TPV?</h3> <p class="faq-a">Aplica una fórmula explícita en lugar de estimaciones genéricas: suma (pistas con cámara × bitrate de subida del fabricante) + (directos simultáneos × bitrate de emisión) + (dispositivos concurrentes en pico × límite configurado por dispositivo) + tráfico de VLAN 1 (TPV y accesos) + margen de reserva. Con esa cifra pide presupuestos de fibra simétrica empresarial y añade respaldo 4G/5G exclusivo para la VLAN 1.</p> </div> <div class="faq-card"> <h3 class="faq-q">¿Por qué falla el Wi-Fi durante los torneos aunque el test de velocidad sea rápido en recepción?</h3> <p class="faq-a">Porque un router doméstico no soporta la densidad de dispositivos concurrentes (4 jugadores por pista más acompañantes y público) ni compensa la atenuación de las cerchas metálicas y el cristal templado. Se saturan el tiempo de aire y la tabla NAT antes de llenar la fibra; la solución es desplegar puntos de acceso Wi-Fi 6 empresariales cableados al switch y separar el tráfico en VLAN.</p> </div> <div class="faq-card"> <h3 class="faq-q">¿Es obligatorio separar el TPV, las cámaras y el Wi-Fi de jugadores en distintas VLAN?</h3> <p class="faq-a">Sí, es la buena práctica imprescindible en cualquier club profesional. Aislar VLAN 1 (TPV, recepción y accesos), VLAN 2 (cámaras y retransmisión) y VLAN 3 (invitados con portal cautivo y tope de velocidad calculado según tu fibra) evita brechas de seguridad y garantiza que los móviles del público nunca interrumpan un cobro ni un partido en directo.</p> </div> <div class="faq-card"> <h3 class="faq-q">¿Qué cableado y protección eléctrica conviene usar en pistas outdoor y en el rack de red?</h3> <p class="faq-a">En exterior debe utilizarse cable Cat6 o Cat6A apantallado con cubierta de polietileno resistente a rayos UV, cajas estancas IP65/IP67, descargadores de sobretensión y puntos de acceso de exterior alimentados por switch PoE gestionable. En el rack calcula el SAI (UPS) sumando los vatios de ONT, router, switch PoE, TPV y controlador de accesos divididos por el factor de potencia más margen de reserva.</p> </div> <div class="faq-card"> <h3 class="faq-q">¿Qué requiere Save my Play a nivel de red y qué incluyen Plan B y Plan A?</h3> <p class="faq-a">Save my Play —distribuido oficialmente por CoolPadel— se fija en la malla a 4 metros en unos 10 minutos sin obras, se enciende en 1 minuto, se conecta a la VLAN 2 del club y funciona de forma independiente a Playtomic, MATCHi o Resasports. El hardware en propiedad cuesta 180 € por pista; Plan B (27–45 € por pista y mes, con tramo según el número de pistas del club y sin permanencia) incluye grabación de partido completo, highlights con QR, live streaming y herramientas de coaching (dibujo sobre vídeo, cámara lenta y feedback por voz), y Plan A (136 € por pista y mes) añade analítica táctica con IA —las herramientas de coaching están incluidas en ambos planes— con condiciones favorables a medida para cadenas multiclub.</p> </div> <div class="faq-card"> <h3 class="faq-q">¿Cómo se gestiona el RGPD en cámaras de pista y la estandarización en cadenas multiclub?</h3> <p class="faq-a">El RGPD (supervisado en España por la AEPD) cubre highlights, grabación de partidos completos y live streaming: el club informa a los jugadores, recaba el consentimiento cuando corresponde e imprime y coloca el cartel en pista, y CoolPadel proporciona el PDF del modelo de cartel informativo y el anexo del Art. 28. En cadenas multiclub, replicar el mismo esquema de tres VLAN y Save my Play facilita supervisar todas las sedes con condiciones favorables a medida.</p> </div> </div> </section> </article> <section class="wa-closing-card" aria-labelledby="wa-cta-heading"> <div class="wa-closing-badge">Asesoramiento técnico directo B2B · CoolPadel</div> <h2 id="wa-cta-heading">¿Quieres revisar la conectividad de tu club antes de instalar cámaras o ampliar pistas?</h2> <p class="wa-closing-lead">Soy Javier, fundador de CoolPadel y distribuidor oficial de Save my Play. Si estás montando un club nuevo, sufriendo cortes en torneos o planificando cámaras en tus pistas indoor u outdoor, escríbeme directo por WhatsApp: revisamos tu plano de pistas, fibra y cobertura rápidamente y te enseño una demo real en directo.</p> <ul class="wa-closing-list"> <li><span class="wa-check" aria-hidden="true">✓</span><span>Revisión práctica de tu número de pistas, cobertura Wi-Fi y VLAN de cámaras</span></li> <li><span class="wa-check" aria-hidden="true">✓</span><span>Cálculo personalizado de Plan B (con coaching incluido) o Plan A con IA y condiciones para cadenas multiclub</span></li> <li><span class="wa-check" aria-hidden="true">✓</span><span>Demo en directo de Save my Play y documentación RGPD (cartel PDF + anexo Art. 28)</span></li> </ul> <a href="https://wa.me/34680317486?text=Hola%20Javier%2C%20he%20le%C3%ADdo%20vuestra%20gu%C3%ADa%20de%20Wi-Fi%20y%20red%20para%20clubes%20de%20p%C3%A1del.%20Quiero%20revisar%20la%20conectividad%20de%20mi%20club%20y%20ver%20una%20demo%20de%20Save%20my%20Play." target="_blank" rel="noopener noreferrer" class="wa-closing-btn"> <i data-lucide="message-circle" style="width:18px;height:18px;flex-shrink:0;" class="w-5 h-5 shrink-0"></i> <span>Hablar con Javier por WhatsApp</span> </a> </section> </main> <footer class="bg-[#3478a6] bg-textured-blue text-white pt-14 pb-10 border-t border-sky-700/40 text-xs"> <div class="max-w-[1700px] mx-auto px-4 sm:px-8 space-y-10"> <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-white/20"> <div class="flex items-center gap-3.5"> <img src="/assets/images/coolpadel-mascot-hd.png" alt="Mascota CoolPadel" width="60" height="60" class="h-10 sm:h-12 w-auto object-contain drop-shadow-sm" loading="lazy"> <img src="/assets/images/coolpadel-typography-hd.webp" alt="CoolPadel" width="160" height="32" class="h-5 sm:h-6 w-auto object-contain drop-shadow-sm" loading="lazy"> </div> </div> <nav aria-label="Estructura y Silos SEO de CoolPadel" class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-left"> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Soluciones B2B</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Hub de Cámaras para Clubes</a></li> <li><a href="/save-my-play/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Save my Play España (+2.000)</a></li> <li><a href="/camaras/articulos/cuanto-cuesta-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Cuánto Cuesta Poner Cámaras</a></li> <li><a href="/camaras/articulos/es-rentable-poner-camaras/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Rentabilidad de Cámaras</a></li> <li><a href="/llaveros-padel-personalizados/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Llaveros de Pádel 3D</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Software &amp; Pistas</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/camaras-padel-playtomic/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Compatibilidad Playtomic</a></li> <li><a href="/camaras-padel-matchi/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Compatibilidad MATCHi</a></li> <li><a href="/camaras-padel-resasports/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Compatibilidad Resasports</a></li> <li><a href="/camaras/articulos/camaras-de-padel-o-videovigilancia/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Cámaras Pádel vs Videovigilancia</a></li> <li><a href="/blog/clubs-padel-autonomos-sin-personal-24-7/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Clubes Autónomos 24/7</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Herramientas B2B</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/herramientas/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Suite Herramientas para Clubes</a></li> <li><a href="/herramientas/calculadora-roi-camaras-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Calculadora ROI Cámaras</a></li> <li><a href="/blog/live-streaming-torneos-padel-multipista/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Live Streaming Multipista</a></li> <li><a href="/blog/smart-courts-pistas-inteligentes-padel-horas-valle/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Smart Courts y Domótica</a></li> </ul> </div> <div class="space-y-3"> <div class="font-heading font-black text-sm uppercase tracking-wider text-white">Guías &amp; Blog B2B</div> <ul class="space-y-2 text-white/80 font-normal"> <li><a href="/blog/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition font-bold text-[#f2920b]">Índice del Blog &amp; Estudios</a></li> <li><a href="/blog/normativa-rgpd-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Normativa RGPD Cámaras Pádel</a></li> <li><a href="/blog/rentabilidad-camaras-pistas-padel/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Precios y ROI de Cámaras</a></li> <li><a href="/blog/wifi-red-fibra-conectividad-club-padel-camaras-tpv/" class="hover:text-white underline decoration-white/20 underline-offset-2 transition">Wi-Fi, Fibra y Red para Clubes</a></li> </ul> </div> </nav> <div class="pt-8 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-white/75 text-center sm:text-left"> <span>© 2026 CoolPadel Studios · Todos los derechos reservados</span> <div class="flex items-center gap-3"> <a href="/#contacto" class="hover:text-white/90 underline decoration-white/30 underline-offset-2 transition">Contacto CoolPadel</a> <span class="opacity-40">·</span> <a href="https://www.instagram.com/coolpadel_/" target="_blank" rel="noopener noreferrer" class="opacity-75 hover:opacity-100 transition text-white" title="Instagram CoolPadel">@coolpadel_</a> </div> </div> </div> </footer> <div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50"> <a href="https://wa.me/34680317486?text=Hola%20Javier%2C%20he%20le%C3%ADdo%20vuestra%20gu%C3%ADa%20de%20Wi-Fi%20y%20red%20para%20clubes%20de%20p%C3%A1del.%20Quiero%20revisar%20la%20conectividad%20de%20mi%20club%20y%20ver%20una%20demo%20de%20Save%20my%20Play." target="_blank" rel="noopener noreferrer" style="background-color: #f2920b;" class="inline-flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 rounded-full text-slate-950 font-heading font-black text-xs sm:text-sm uppercase tracking-wider transition-all duration-200 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 group"> <i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-950 stroke-[2.5] shrink-0"></i> <span>Pedir demo WhatsApp</span> </a> </div> <script>if(window.lucide)window.lucide.createIcons();</script> <script src="/assets/js/cp-analytics.js?v=20261210-origen-bots" defer="defer"></script> </body> </html> 
